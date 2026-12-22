@@ -124,17 +124,7 @@ jobs:
 
     - name: Update website files
       run: |
-        cp -f ./master/anti-ad-easylist.txt ./website/
-        cp -f ./master/anti-ad-easylist.txt.md5 ./website/
-        cp -f ./master/anti-ad-adguard.txt ./website/
-        cp -f ./master/anti-ad-adguard.txt.md5 ./website/
-        cp -f ./master/adblock-for-dnsmasq.conf ./website/
-        cp -f ./master/anti-ad-smartdns.conf ./website/
-        cp -f ./master/anti-ad-surge.txt ./website/
-        cp -f ./master/anti-ad-surge2.txt ./website/
-        cp -f ./master/anti-ad-clash.yaml ./website/
-        cp -f ./master/anti-ad-domains.txt ./website/
-        [ -s './master/anti-ad-sing-box.srs' ] && cp -f ./master/anti-ad-sing-box.srs ./website/adblock_adguard.srs
+        cp -f ./master/anti-ad-sing-box.srs ./website/adblock_adguard.srs
 
 
     - name: Commit to website
