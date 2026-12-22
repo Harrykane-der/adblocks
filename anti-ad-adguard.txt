@@ -1,11 +1,11 @@
 !Title: anti-AD for AdGuard
-!Version: 20261222082617944002686
-!Last modified: Tue Dec 22 08:26:17 UTC 2026
-!Updated: 2026-12-22T08:26:17+00:00
+!Version: 20261222083438975162181
+!Last modified: Tue Dec 22 08:34:38 UTC 2026
+!Updated: 2026-12-22T08:34:38+00:00
 !Expires: 4 days
 !Homepage: https://anti-ad.net/
 !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
-!Total lines: 642013
+!Total lines: 642014
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -356864,6 +356864,7 @@
 ||mcjdvsvjsnpdb.online^
 ||mcjrotc.com^
 ||mcjwsxoodhyxo.site^
+||mcjztvaezhapq.site^
 ||load.ss.mckautospareparts.co.za^
 ||email.mckaysoftware.co.nz^
 ||email.mckaywealth.com^

@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222162613
+#VER=20261222163433
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=763406
+#TOTAL_LINES=763407
 0--4.com
 0--d.com
 0-0-0checkmate.com
@@ -439172,6 +439172,7 @@ email.hub.mcj.vc
 mcjdvsvjsnpdb.online
 mcjrotc.com
 mcjwsxoodhyxo.site
+mcjztvaezhapq.site
 load.ss.mckautospareparts.co.za
 email.mckaysoftware.co.nz
 email.mckaywealth.com

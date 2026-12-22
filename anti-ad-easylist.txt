@@ -1,9 +1,9 @@
 !Title: anti-AD
-!Version: 20261222162609
+!Version: 20261222163427
 !Homepage: https://github.com/privacy-protection-tools/anti-AD
 !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 !!!This list only applies to "AdGuard Home".
-!Total lines: 614539
+!Total lines: 614540
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -341765,6 +341765,7 @@
 ||mcjdvsvjsnpdb.online^
 ||mcjrotc.com^
 ||mcjwsxoodhyxo.site^
+||mcjztvaezhapq.site^
 ||load.ss.mckautospareparts.co.za^
 ||email.mckaysoftware.co.nz^
 ||email.mckaywealth.com^
