@@ -1,9 +1,9 @@
 !Title: anti-AD
-!Version: 20261222144938
+!Version: 20261222145859
 !Homepage: https://github.com/privacy-protection-tools/anti-AD
 !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 !!!This list only applies to "AdGuard Home".
-!Total lines: 614595
+!Total lines: 614596
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -284642,6 +284642,7 @@
 ||jixtarelar.xyz^
 ||jixx.de^
 ||jixx.net^
+||jiydbkfdwoxwe.space^
 ||dns.jiyi.eu^
 ||jiying.xyz^
 ||jiyrljjteuhoe.space^

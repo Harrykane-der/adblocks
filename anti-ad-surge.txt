@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222144939
+#VER=20261222145901
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644407
+#TOTAL_LINES=644408
 DOMAIN-SUFFIX,0--4.com
 DOMAIN-SUFFIX,0--d.com
 DOMAIN-SUFFIX,0-0-0checkmate.com
@@ -298391,6 +298391,7 @@ DOMAIN-SUFFIX,jixmlx.xyz
 DOMAIN-SUFFIX,jixtarelar.xyz
 DOMAIN-SUFFIX,jixx.de
 DOMAIN-SUFFIX,jixx.net
+DOMAIN-SUFFIX,jiydbkfdwoxwe.space
 DOMAIN-SUFFIX,dns.jiyi.eu
 DOMAIN-SUFFIX,jiying.xyz
 DOMAIN-SUFFIX,jiyrljjteuhoe.space

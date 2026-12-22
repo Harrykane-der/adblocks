@@ -1,11 +1,11 @@
 !Title: anti-AD for AdGuard
-!Version: 20261222064949830000318
-!Last modified: Tue Dec 22 06:49:49 UTC 2026
-!Updated: 2026-12-22T06:49:49+00:00
+!Version: 20261222065911876349864
+!Last modified: Tue Dec 22 06:59:11 UTC 2026
+!Updated: 2026-12-22T06:59:11+00:00
 !Expires: 4 days
 !Homepage: https://anti-ad.net/
 !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
-!Total lines: 642066
+!Total lines: 642067
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -297321,6 +297321,7 @@
 ||jixtarelar.xyz^
 ||jixx.de^
 ||jixx.net^
+||jiydbkfdwoxwe.space^
 ||dns.jiyi.eu^
 ||jiying.xyz^
 ||jiyrljjteuhoe.space^
