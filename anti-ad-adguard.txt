@@ -1,11 +1,11 @@
 !Title: anti-AD for AdGuard
-!Version: 20261222073524291362088
-!Last modified: Tue Dec 22 07:35:24 UTC 2026
-!Updated: 2026-12-22T07:35:24+00:00
+!Version: 20261222074115297434016
+!Last modified: Tue Dec 22 07:41:15 UTC 2026
+!Updated: 2026-12-22T07:41:15+00:00
 !Expires: 4 days
 !Homepage: https://anti-ad.net/
 !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
-!Total lines: 641929
+!Total lines: 641930
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -554830,6 +554830,7 @@
 ||tpk.mx^
 ||tpk.ro^
 ||tpkpolus.ru^
+||tpkqluaapzitd.website^
 ||tpkzvbvlcogsx.website^
 ||email.tpl.sh.cn^
 ||tpladserver.com^

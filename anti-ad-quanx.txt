@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222153524
+#VER=20261222154115
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644270
+#TOTAL_LINES=644271
 host-suffix,0--4.com,reject
 host-suffix,0--d.com,reject
 host-suffix,0-0-0checkmate.com,reject
@@ -556820,6 +556820,7 @@ host-suffix,tpk.lv,reject
 host-suffix,tpk.mx,reject
 host-suffix,tpk.ro,reject
 host-suffix,tpkpolus.ru,reject
+host-suffix,tpkqluaapzitd.website,reject
 host-suffix,tpkzvbvlcogsx.website,reject
 host-suffix,email.tpl.sh.cn,reject
 host-suffix,tpladserver.com,reject

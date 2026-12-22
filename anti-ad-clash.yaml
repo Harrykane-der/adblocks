@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222153522
+#VER=20261222154113
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644270
+#TOTAL_LINES=644271
 
 #RULE-SET,AntiAd,REJECT
 payload:
@@ -556823,6 +556823,7 @@ payload:
   - '+.tpk.mx'
   - '+.tpk.ro'
   - '+.tpkpolus.ru'
+  - '+.tpkqluaapzitd.website'
   - '+.tpkzvbvlcogsx.website'
   - '+.email.tpl.sh.cn'
   - '+.tpladserver.com'
