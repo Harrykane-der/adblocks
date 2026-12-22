@@ -1,11 +1,11 @@
 !Title: anti-AD for AdGuard
-!Version: 20261222061639079570746
-!Last modified: Tue Dec 22 06:16:39 UTC 2026
-!Updated: 2026-12-22T06:16:39+00:00
+!Version: 20261222064026182501477
+!Last modified: Tue Dec 22 06:40:26 UTC 2026
+!Updated: 2026-12-22T06:40:26+00:00
 !Expires: 4 days
 !Homepage: https://anti-ad.net/
 !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
-!Total lines: 642056
+!Total lines: 642063
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -160828,6 +160828,7 @@
 ||djnezvbvenyrm.website^
 ||djnmhjfmdymrz.space^
 ||djnnocdcxyooe.site^
+||djnqlcvrnadpu.website^
 ||djnqnduxmpixy.website^
 ||omni.djoglobal.com^
 ||somni.djoglobal.com^
@@ -219169,6 +219170,7 @@
 ||fmiphone-apple.com^
 ||fmipurdtuta.com^
 ||fmiruvozqvac.com^
+||fmituzwu.de^
 ||fmivies.to^
 ||fmjabekytruuu.online^
 ||fmjhlfcdkgyht.online^
@@ -308563,6 +308565,7 @@
 ||kibads.com^
 ||kibarmedya.com^
 ||kibbbbipayouts.info^
+||kibberdairy.com^
 ||kibbleandbytes.com^
 ||bls.kibblesandcuts.com^
 ||static.kibboko.com^
@@ -317349,6 +317352,7 @@
 ||kwqnki.xyz^
 ||gtm.kwr.com.br^
 ||kwrhuac.shop^
+||kwrovhstmfeoq.space^
 ||kwrxjobcqfnne.website^
 ||tp.kws.com^
 ||kwsebnxfzjxkkn.com^
@@ -438833,6 +438837,7 @@
 ||positiveconnectionstotheworld.com^
 ||s.positivedevelopment.com^
 ||positivefarm.me^
+||positivehill.org^
 ||sentry.tools.positiveintelligence.com^
 ||email.mg.positiveintelligence.com^
 ||email.positiveintelligence.com^
@@ -568671,6 +568676,7 @@
 ||analytics.unbeaten.gg^
 ||unbecominghall.com^
 ||unbecominglamp.com^
+||unbedwashday.com^
 ||unbeedrillom.com^
 ||pageviews.unbegames.com^
 ||unbelievableheartbreak.com^
@@ -571482,6 +571488,7 @@
 ||unwindrecordersquare.com^
 ||unwindrevision.com^
 ||unwisepoliticallybenignity.com^
+||unwishcacimbo.com^
 ||unwitting-film.com^
 ||unwontcajun.top^
 ||unwoobater.com^

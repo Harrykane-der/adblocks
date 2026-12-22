@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222141634
+#VER=20261222144019
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=763448
+#TOTAL_LINES=763455
 0--4.com
 0--d.com
 0-0-0checkmate.com
@@ -216253,6 +216253,7 @@ plausible.lb.djnd.si
 djnezvbvenyrm.website
 djnmhjfmdymrz.space
 djnnocdcxyooe.site
+djnqlcvrnadpu.website
 djnqnduxmpixy.website
 omni.djoglobal.com
 somni.djoglobal.com
@@ -280703,6 +280704,7 @@ info.fminet.com
 fmiphone-apple.com
 fmipurdtuta.com
 fmiruvozqvac.com
+fmituzwu.de
 fmivies.to
 fmjabekytruuu.online
 fmjhlfcdkgyht.online
@@ -386022,6 +386024,7 @@ kib.hu
 kibads.com
 kibarmedya.com
 kibbbbipayouts.info
+kibberdairy.com
 kibbleandbytes.com
 bls.kibblesandcuts.com
 static.kibboko.com
@@ -395461,6 +395464,7 @@ kwqkfcgfpojpw.site
 kwqnki.xyz
 gtm.kwr.com.br
 kwrhuac.shop
+kwrovhstmfeoq.space
 kwrxjobcqfnne.website
 tp.kws.com
 kwsebnxfzjxkkn.com
@@ -538047,6 +538051,7 @@ serverstape.positiveco.com.br
 positiveconnectionstotheworld.com
 s.positivedevelopment.com
 positivefarm.me
+positivehill.org
 sentry.tools.positiveintelligence.com
 email.mg.positiveintelligence.com
 email.positiveintelligence.com
@@ -683944,6 +683949,7 @@ unbeastskilled.shop
 analytics.unbeaten.gg
 unbecominghall.com
 unbecominglamp.com
+unbedwashday.com
 unbeedrillom.com
 pageviews.unbegames.com
 unbelievableheartbreak.com
@@ -687141,6 +687147,7 @@ unwindjokerago.com
 unwindrecordersquare.com
 unwindrevision.com
 unwisepoliticallybenignity.com
+unwishcacimbo.com
 unwitting-film.com
 unwontcajun.top
 unwoobater.com

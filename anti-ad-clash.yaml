@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222141637
+#VER=20261222144024
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644397
+#TOTAL_LINES=644404
 
 #RULE-SET,AntiAd,REJECT
 payload:
@@ -161215,6 +161215,7 @@ payload:
   - '+.djnezvbvenyrm.website'
   - '+.djnmhjfmdymrz.space'
   - '+.djnnocdcxyooe.site'
+  - '+.djnqlcvrnadpu.website'
   - '+.djnqnduxmpixy.website'
   - '+.omni.djoglobal.com'
   - '+.somni.djoglobal.com'
@@ -219658,6 +219659,7 @@ payload:
   - '+.fmiphone-apple.com'
   - '+.fmipurdtuta.com'
   - '+.fmiruvozqvac.com'
+  - '+.fmituzwu.de'
   - '+.fmivies.to'
   - '+.fmjabekytruuu.online'
   - '+.fmjhlfcdkgyht.online'
@@ -309656,6 +309658,7 @@ payload:
   - '+.kibads.com'
   - '+.kibarmedya.com'
   - '+.kibbbbipayouts.info'
+  - '+.kibberdairy.com'
   - '+.kibbleandbytes.com'
   - '+.bls.kibblesandcuts.com'
   - '+.static.kibboko.com'
@@ -318469,6 +318472,7 @@ payload:
   - '+.kwqnki.xyz'
   - '+.gtm.kwr.com.br'
   - '+.kwrhuac.shop'
+  - '+.kwrovhstmfeoq.space'
   - '+.kwrxjobcqfnne.website'
   - '+.tp.kws.com'
   - '+.kwsebnxfzjxkkn.com'
@@ -440314,6 +440318,7 @@ payload:
   - '+.positiveconnectionstotheworld.com'
   - '+.s.positivedevelopment.com'
   - '+.positivefarm.me'
+  - '+.positivehill.org'
   - '+.sentry.tools.positiveintelligence.com'
   - '+.email.mg.positiveintelligence.com'
   - '+.email.positiveintelligence.com'
@@ -570700,6 +570705,7 @@ payload:
   - '+.analytics.unbeaten.gg'
   - '+.unbecominghall.com'
   - '+.unbecominglamp.com'
+  - '+.unbedwashday.com'
   - '+.unbeedrillom.com'
   - '+.pageviews.unbegames.com'
   - '+.unbelievableheartbreak.com'
@@ -573514,6 +573520,7 @@ payload:
   - '+.unwindrecordersquare.com'
   - '+.unwindrevision.com'
   - '+.unwisepoliticallybenignity.com'
+  - '+.unwishcacimbo.com'
   - '+.unwitting-film.com'
   - '+.unwontcajun.top'
   - '+.unwoobater.com'

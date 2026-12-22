@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222141630
+#VER=20261222144015
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644397
+#TOTAL_LINES=644404
 DOMAIN-SUFFIX,0--4.com
 DOMAIN-SUFFIX,0--d.com
 DOMAIN-SUFFIX,0-0-0checkmate.com
@@ -161212,6 +161212,7 @@ DOMAIN-SUFFIX,plausible.lb.djnd.si
 DOMAIN-SUFFIX,djnezvbvenyrm.website
 DOMAIN-SUFFIX,djnmhjfmdymrz.space
 DOMAIN-SUFFIX,djnnocdcxyooe.site
+DOMAIN-SUFFIX,djnqlcvrnadpu.website
 DOMAIN-SUFFIX,djnqnduxmpixy.website
 DOMAIN-SUFFIX,omni.djoglobal.com
 DOMAIN-SUFFIX,somni.djoglobal.com
@@ -219655,6 +219656,7 @@ DOMAIN-SUFFIX,info.fminet.com
 DOMAIN-SUFFIX,fmiphone-apple.com
 DOMAIN-SUFFIX,fmipurdtuta.com
 DOMAIN-SUFFIX,fmiruvozqvac.com
+DOMAIN-SUFFIX,fmituzwu.de
 DOMAIN-SUFFIX,fmivies.to
 DOMAIN-SUFFIX,fmjabekytruuu.online
 DOMAIN-SUFFIX,fmjhlfcdkgyht.online
@@ -309653,6 +309655,7 @@ DOMAIN-SUFFIX,kib.hu
 DOMAIN-SUFFIX,kibads.com
 DOMAIN-SUFFIX,kibarmedya.com
 DOMAIN-SUFFIX,kibbbbipayouts.info
+DOMAIN-SUFFIX,kibberdairy.com
 DOMAIN-SUFFIX,kibbleandbytes.com
 DOMAIN-SUFFIX,bls.kibblesandcuts.com
 DOMAIN-SUFFIX,static.kibboko.com
@@ -318466,6 +318469,7 @@ DOMAIN-SUFFIX,kwqkfcgfpojpw.site
 DOMAIN-SUFFIX,kwqnki.xyz
 DOMAIN-SUFFIX,gtm.kwr.com.br
 DOMAIN-SUFFIX,kwrhuac.shop
+DOMAIN-SUFFIX,kwrovhstmfeoq.space
 DOMAIN-SUFFIX,kwrxjobcqfnne.website
 DOMAIN-SUFFIX,tp.kws.com
 DOMAIN-SUFFIX,kwsebnxfzjxkkn.com
@@ -440311,6 +440315,7 @@ DOMAIN-SUFFIX,serverstape.positiveco.com.br
 DOMAIN-SUFFIX,positiveconnectionstotheworld.com
 DOMAIN-SUFFIX,s.positivedevelopment.com
 DOMAIN-SUFFIX,positivefarm.me
+DOMAIN-SUFFIX,positivehill.org
 DOMAIN-SUFFIX,sentry.tools.positiveintelligence.com
 DOMAIN-SUFFIX,email.mg.positiveintelligence.com
 DOMAIN-SUFFIX,email.positiveintelligence.com
@@ -570697,6 +570702,7 @@ DOMAIN-SUFFIX,unbeastskilled.shop
 DOMAIN-SUFFIX,analytics.unbeaten.gg
 DOMAIN-SUFFIX,unbecominghall.com
 DOMAIN-SUFFIX,unbecominglamp.com
+DOMAIN-SUFFIX,unbedwashday.com
 DOMAIN-SUFFIX,unbeedrillom.com
 DOMAIN-SUFFIX,pageviews.unbegames.com
 DOMAIN-SUFFIX,unbelievableheartbreak.com
@@ -573511,6 +573517,7 @@ DOMAIN-SUFFIX,unwindjokerago.com
 DOMAIN-SUFFIX,unwindrecordersquare.com
 DOMAIN-SUFFIX,unwindrevision.com
 DOMAIN-SUFFIX,unwisepoliticallybenignity.com
+DOMAIN-SUFFIX,unwishcacimbo.com
 DOMAIN-SUFFIX,unwitting-film.com
 DOMAIN-SUFFIX,unwontcajun.top
 DOMAIN-SUFFIX,unwoobater.com

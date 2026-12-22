@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222141639
+#VER=20261222144026
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644397
+#TOTAL_LINES=644404
 host-suffix,0--4.com,reject
 host-suffix,0--d.com,reject
 host-suffix,0-0-0checkmate.com,reject
@@ -161212,6 +161212,7 @@ host-suffix,plausible.lb.djnd.si,reject
 host-suffix,djnezvbvenyrm.website,reject
 host-suffix,djnmhjfmdymrz.space,reject
 host-suffix,djnnocdcxyooe.site,reject
+host-suffix,djnqlcvrnadpu.website,reject
 host-suffix,djnqnduxmpixy.website,reject
 host-suffix,omni.djoglobal.com,reject
 host-suffix,somni.djoglobal.com,reject
@@ -219655,6 +219656,7 @@ host-suffix,info.fminet.com,reject
 host-suffix,fmiphone-apple.com,reject
 host-suffix,fmipurdtuta.com,reject
 host-suffix,fmiruvozqvac.com,reject
+host-suffix,fmituzwu.de,reject
 host-suffix,fmivies.to,reject
 host-suffix,fmjabekytruuu.online,reject
 host-suffix,fmjhlfcdkgyht.online,reject
@@ -309653,6 +309655,7 @@ host-suffix,kib.hu,reject
 host-suffix,kibads.com,reject
 host-suffix,kibarmedya.com,reject
 host-suffix,kibbbbipayouts.info,reject
+host-suffix,kibberdairy.com,reject
 host-suffix,kibbleandbytes.com,reject
 host-suffix,bls.kibblesandcuts.com,reject
 host-suffix,static.kibboko.com,reject
@@ -318466,6 +318469,7 @@ host-suffix,kwqkfcgfpojpw.site,reject
 host-suffix,kwqnki.xyz,reject
 host-suffix,gtm.kwr.com.br,reject
 host-suffix,kwrhuac.shop,reject
+host-suffix,kwrovhstmfeoq.space,reject
 host-suffix,kwrxjobcqfnne.website,reject
 host-suffix,tp.kws.com,reject
 host-suffix,kwsebnxfzjxkkn.com,reject
@@ -440311,6 +440315,7 @@ host-suffix,serverstape.positiveco.com.br,reject
 host-suffix,positiveconnectionstotheworld.com,reject
 host-suffix,s.positivedevelopment.com,reject
 host-suffix,positivefarm.me,reject
+host-suffix,positivehill.org,reject
 host-suffix,sentry.tools.positiveintelligence.com,reject
 host-suffix,email.mg.positiveintelligence.com,reject
 host-suffix,email.positiveintelligence.com,reject
@@ -570697,6 +570702,7 @@ host-suffix,unbeastskilled.shop,reject
 host-suffix,analytics.unbeaten.gg,reject
 host-suffix,unbecominghall.com,reject
 host-suffix,unbecominglamp.com,reject
+host-suffix,unbedwashday.com,reject
 host-suffix,unbeedrillom.com,reject
 host-suffix,pageviews.unbegames.com,reject
 host-suffix,unbelievableheartbreak.com,reject
@@ -573511,6 +573517,7 @@ host-suffix,unwindjokerago.com,reject
 host-suffix,unwindrecordersquare.com,reject
 host-suffix,unwindrevision.com,reject
 host-suffix,unwisepoliticallybenignity.com,reject
+host-suffix,unwishcacimbo.com,reject
 host-suffix,unwitting-film.com,reject
 host-suffix,unwontcajun.top,reject
 host-suffix,unwoobater.com,reject

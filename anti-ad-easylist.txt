@@ -1,9 +1,9 @@
 !Title: anti-AD
-!Version: 20261222141629
+!Version: 20261222144013
 !Homepage: https://github.com/privacy-protection-tools/anti-AD
 !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 !!!This list only applies to "AdGuard Home".
-!Total lines: 614585
+!Total lines: 614592
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -153489,6 +153489,7 @@
 ||djnezvbvenyrm.website^
 ||djnmhjfmdymrz.space^
 ||djnnocdcxyooe.site^
+||djnqlcvrnadpu.website^
 ||djnqnduxmpixy.website^
 ||omni.djoglobal.com^
 ||somni.djoglobal.com^
@@ -209789,6 +209790,7 @@
 ||fmiphone-apple.com^
 ||fmipurdtuta.com^
 ||fmiruvozqvac.com^
+||fmituzwu.de^
 ||fmivies.to^
 ||fmjabekytruuu.online^
 ||fmjhlfcdkgyht.online^
@@ -295399,6 +295401,7 @@
 ||kibads.com^
 ||kibarmedya.com^
 ||kibbbbipayouts.info^
+||kibberdairy.com^
 ||kibbleandbytes.com^
 ||bls.kibblesandcuts.com^
 ||static.kibboko.com^
@@ -303762,6 +303765,7 @@
 ||kwqnki.xyz^
 ||gtm.kwr.com.br^
 ||kwrhuac.shop^
+||kwrovhstmfeoq.space^
 ||kwrxjobcqfnne.website^
 ||tp.kws.com^
 ||kwsebnxfzjxkkn.com^
@@ -419659,6 +419663,7 @@
 ||positiveconnectionstotheworld.com^
 ||s.positivedevelopment.com^
 ||positivefarm.me^
+||positivehill.org^
 ||sentry.tools.positiveintelligence.com^
 ||email.mg.positiveintelligence.com^
 ||email.positiveintelligence.com^
@@ -543895,6 +543900,7 @@
 ||unbeastskilled.shop^
 ||unbecominghall.com^
 ||unbecominglamp.com^
+||unbedwashday.com^
 ||unbeedrillom.com^
 ||pageviews.unbegames.com^
 ||unbelievableheartbreak.com^
@@ -546576,6 +546582,7 @@
 ||unwindrecordersquare.com^
 ||unwindrevision.com^
 ||unwisepoliticallybenignity.com^
+||unwishcacimbo.com^
 ||unwitting-film.com^
 ||unwontcajun.top^
 ||unwoobater.com^
