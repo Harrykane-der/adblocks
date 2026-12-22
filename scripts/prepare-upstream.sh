@@ -16,10 +16,42 @@ easylist=(
 	'https://easylist.to/easylist/easyprivacy.txt'
 	'https://raw.githubusercontent.com/banbendalao/ADgk/master/ADgk.txt'
 	'https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt'
+	# OISD / anti-AD / AdGuard / 乘风 / 反反广告
+	'https://abp.oisd.nl/basic/'
+	'https://big.oisd.nl/'
+	'https://github.com/privacy-protection-tools/anti-AD/raw/refs/heads/master/anti-ad-adguard.txt'
+	'https://anti-ad.net/easylist.txt'
+	'https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt'
+	'https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt'
+	'https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/mv.txt'
+	'https://easylist-downloads.adblockplus.org/antiadblockfilters.txt'
+	'https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt'
+	'https://raw.githubusercontent.com/zsakvo/AdGuard-Custom-Rule/master/rule/zhihu.txt'
+	# KoolProxy
+	'https://github.com/ilxp/koolproxy/raw/main/rules/daily.txt'
+	# uBlock 内置规则
+	'https://ublockorigin.pages.dev/filters/badware.txt'
+	'https://gitcdn.link/cdn/uBlockOrigin/uAssetsCDN/main/filters/privacy.txt'
+	'https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt'
+	'https://cdn.statically.io/gh/uBlockOrigin/uAssetsCDN/main/filters/resource-abuse.txt'
+	'https://gitcdn.link/cdn/uBlockOrigin/uAssetsCDN/main/filters/unbreak.txt'
+	# 217heidai / 小说 / 1Hosts / HaGeZi
+	'https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt'
+	'https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/fqnovel-fxxk_ads'
+	'https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/fq2.txt'
+	'https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/qimao-ads'
+	'https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt'
+	'https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-ips.txt'
+	'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh-vpn-proxy-bypass.txt'
+	'https://github.com/badmojr/1Hosts/raw/refs/heads/master/Xtra/adblock.txt'
+	'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt'
 )
 hosts=(
 	'https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts-online.txt'
 	'https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt'
+	'https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts'
+	'https://adaway.org/hosts.txt'
+	'https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt'
 )
 strict_hosts=(
 	'https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt'
