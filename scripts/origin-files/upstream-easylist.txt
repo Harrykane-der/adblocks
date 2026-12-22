@@ -1,4 +1,4 @@
-! easylist-0 2026-12-22 06:58:15 UTC
+! easylist-0 2026-12-22 07:04:15 UTC
 ! https://easylist-downloads.adblockplus.org/easylist.txt
 ||000491b06a.com^
 ||0017c6c37c.com^
@@ -54618,7 +54618,7 @@
 ||zzxzemoirgkui.website^
 ||zzybrnbumgxif.space^
 ||zzzmxvoxooaat.site^
-! easylist-1 2026-12-22 06:58:17 UTC
+! easylist-1 2026-12-22 07:04:16 UTC
 ! https://filters.adtidy.org/windows/filters/224_optimized.txt
 ||003store.com^
 ||007bq3y7e5.com^
@@ -58216,7 +58216,7 @@
 ||zyy25t69u.com^
 ||zzfxfz.com^
 ||zzuccikqt.com^
-! easylist-2 2026-12-22 06:58:19 UTC
+! easylist-2 2026-12-22 07:04:17 UTC
 ! https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 ||2005net.net^$third-party
 ||3jia5.com^$third-party
@@ -58376,7 +58376,7 @@
 ||zndsssp.dangbei.net^
 ||zoosnet.net^$third-party
 ||zoossoft.cn^$third-party
-! easylist-3 2026-12-22 06:58:19 UTC
+! easylist-3 2026-12-22 07:04:18 UTC
 ! https://easylist.to/easylist/fanboy-annoyance.txt
 ||1worldonline.com^$third-party
 ||24smi.org^$third-party
@@ -59323,7 +59323,7 @@
 ||zfacts.com^$third-party
 ||zgody.infor.pl^
 ||zoomanalytics.co^$third-party
-! easylist-4 2026-12-22 06:58:19 UTC
+! easylist-4 2026-12-22 07:04:18 UTC
 ! https://easylist.to/easylist/easyprivacy.txt
 ||0.myikas.com^
 ||0.net.easyjet.com^
@@ -106994,7 +106994,7 @@
 ||zzaoea.costacrociere.it^
 ||zzqyxd.smartpozyczka.pl^
 ||zzsqqx.shopjapan.co.jp^
-! easylist-5 2026-12-22 06:58:19 UTC
+! easylist-5 2026-12-22 07:04:18 UTC
 ! https://raw.githubusercontent.com/banbendalao/ADgk/master/ADgk.txt
 ||*.wap.xsbiquge.com^
 ||*serror*.wo.com.cn^
@@ -110203,7 +110203,7 @@
 ||zzhengyuli.com^
 ||zzm.cn^
 ||zzyanhushi.com^
-! easylist-6 2026-12-22 06:58:19 UTC
+! easylist-6 2026-12-22 07:04:18 UTC
 ! https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
 ||1500020991.vodplayer.wxamedia.com^
 ||1500022744.vodplayer.wxamedia.com^
@@ -111182,7 +111182,7 @@
 ||zhihu-web-analytics.zhihu.com^
 ||zjres-ad.kajicam.com^
 ||zxid-m.mobileservice.cn^
-! easylist-7 2026-12-22 06:58:19 UTC
+! easylist-7 2026-12-22 07:04:18 UTC
 ! https://abp.oisd.nl/basic/
 ||0-02.net^
 ||0.myikas.com^
@@ -180412,7 +180412,7 @@
 ||zzyqkeniw.com^
 ||zzz.zybee.ai^
 ||zzzmxvoxooaat.site^
-! easylist-8 2026-12-22 06:58:21 UTC
+! easylist-8 2026-12-22 07:04:20 UTC
 ! https://big.oisd.nl/
 ||0-0-2day.vercel.app^
 ||0-02.net^
@@ -397625,9 +397625,9 @@
 ||zzz-log-upload.mihoyo.com^
 ||zzz.zybee.ai^
 ||zzzmxvoxooaat.site^
-! easylist-9 2026-12-22 06:58:24 UTC
+! easylist-9 2026-12-22 07:04:23 UTC
 ! https://github.com/privacy-protection-tools/anti-AD/raw/refs/heads/master/anti-ad-adguard.txt
-! easylist-10 2026-12-22 06:58:24 UTC
+! easylist-10 2026-12-22 07:04:23 UTC
 ! https://anti-ad.net/easylist.txt
 ||*-analytics*.huami.com^
 ||*.mmstat.com^
@@ -494964,7 +494964,7 @@
 ||zzyanhushi.com^
 ||zzybrnbumgxif.space^
 ||zzzmxvoxooaat.site^
-! easylist-11 2026-12-22 06:58:25 UTC
+! easylist-11 2026-12-22 07:04:24 UTC
 ! https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 |a.klaviyo.com^
 ||*-datareceiver.aki-game.net^
@@ -702995,16 +702995,16 @@
 ||zzzoraclecloudsupportp04e10-img-enh-cdn.eloquademos.com^
 ||zzzoraclecloudsupportp07e10-app-hs.eloquademos.com^
 ||zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com^
-! easylist-12 2026-12-22 06:58:25 UTC
+! easylist-12 2026-12-22 07:04:25 UTC
 ! https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 ||c.m.163.com^$subdocument
 ||files.jb51.net^$image
 ||i8.chinanews.com^$subdocument
 ||img0.pcgames.com.cn^$object
 ||www.rjno1.com^$inline-script
-! easylist-13 2026-12-22 06:58:26 UTC
+! easylist-13 2026-12-22 07:04:25 UTC
 ! https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/mv.txt
-! easylist-14 2026-12-22 06:58:26 UTC
+! easylist-14 2026-12-22 07:04:25 UTC
 ! https://easylist-downloads.adblockplus.org/antiadblockfilters.txt
 ||2znp09oa.com^
 ||3rdspacetech.com^
@@ -705348,7 +705348,7 @@
 ||zipthelake.com^
 ||zlp6s.pw^
 ||zonewedgeshaft.com^
-! easylist-15 2026-12-22 06:58:27 UTC
+! easylist-15 2026-12-22 07:04:26 UTC
 ! https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt
 ||*-ad-sign.byteimg.com^
 ||*-ad.a.yximgs.com^
@@ -935387,11 +935387,11 @@
 ||zzzoraclecloudsupportp04e10-img-enh-cdn.eloquademos.com^
 ||zzzoraclecloudsupportp07e10-app-hs.eloquademos.com^
 ||zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com^
-! easylist-16 2026-12-22 06:58:29 UTC
+! easylist-16 2026-12-22 07:04:28 UTC
 ! https://raw.githubusercontent.com/zsakvo/AdGuard-Custom-Rule/master/rule/zhihu.txt
-! easylist-17 2026-12-22 06:58:29 UTC
+! easylist-17 2026-12-22 07:04:28 UTC
 ! https://github.com/ilxp/koolproxy/raw/main/rules/daily.txt
-! easylist-18 2026-12-22 06:58:29 UTC
+! easylist-18 2026-12-22 07:04:28 UTC
 ! https://ublockorigin.pages.dev/filters/badware.txt
 ||007itshop.com^$all
 ||0120999900.net^$doc
@@ -938717,9 +938717,9 @@
 ||zsi4.com^$all
 ||zuisaidou021926.com^$doc
 ||zykqk.com^$all
-! easylist-19 2026-12-22 06:58:29 UTC
+! easylist-19 2026-12-22 07:04:28 UTC
 ! https://gitcdn.link/cdn/uBlockOrigin/uAssetsCDN/main/filters/privacy.txt
-! easylist-20 2026-12-22 06:58:29 UTC
+! easylist-20 2026-12-22 07:04:28 UTC
 ! https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt
 ||adwell.app^$3p,badfilter
 ||banei-keiba.or.jp^$badfilter
@@ -938736,11 +938736,11 @@
 ||uijarxbm.com^
 ||vrkonefd.buzz^$popup,doc
 ||xpobbwxzhe-l.site^$popup,doc
-! easylist-21 2026-12-22 06:58:29 UTC
+! easylist-21 2026-12-22 07:04:28 UTC
 ! https://cdn.statically.io/gh/uBlockOrigin/uAssetsCDN/main/filters/resource-abuse.txt
-! easylist-22 2026-12-22 06:58:30 UTC
+! easylist-22 2026-12-22 07:04:29 UTC
 ! https://gitcdn.link/cdn/uBlockOrigin/uAssetsCDN/main/filters/unbreak.txt
-! easylist-23 2026-12-22 06:58:30 UTC
+! easylist-23 2026-12-22 07:04:29 UTC
 ! https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt
 ||0-02.net^
 ||0-btc.com^
@@ -1180378,13 +1180378,13 @@
 ||zzzoraclecloudsupportp02e10-app-hs.eloquademos.com^
 ||zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com^
 ||zzzperform.com^
-! easylist-24 2026-12-22 06:58:31 UTC
+! easylist-24 2026-12-22 07:04:30 UTC
 ! https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/fqnovel-fxxk_ads
-! easylist-25 2026-12-22 06:58:31 UTC
+! easylist-25 2026-12-22 07:04:30 UTC
 ! https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/fq2.txt
-! easylist-26 2026-12-22 06:58:31 UTC
+! easylist-26 2026-12-22 07:04:30 UTC
 ! https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/qimao-ads
-! easylist-27 2026-12-22 06:58:31 UTC
+! easylist-27 2026-12-22 07:04:30 UTC
 ! https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
 ||*-ad-sign.byteimg.com^
 ||*-ad.a.yximgs.com^
@@ -1182158,9 +1182158,9 @@
 ||zx-adnet.com^$third-party
 ||zxw51.com^$third-party
 ||zzad.com^$third-party
-! easylist-28 2026-12-22 06:58:32 UTC
+! easylist-28 2026-12-22 07:04:30 UTC
 ! https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-ips.txt
-! easylist-29 2026-12-22 06:58:32 UTC
+! easylist-29 2026-12-22 07:04:31 UTC
 ! https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh-vpn-proxy-bypass.txt
 ||000000555.xyz^
 ||0025974bf482fe84ac6a59293ae0bc0432a7b9fc.com^
@@ -1197604,9 +1197604,9 @@
 ||zymverto.ru^
 ||zynqorelia.xyz^
 ||zzzzz.click^
-! easylist-30 2026-12-22 06:58:32 UTC
+! easylist-30 2026-12-22 07:04:31 UTC
 ! https://github.com/badmojr/1Hosts/raw/refs/heads/master/Xtra/adblock.txt
-! easylist-31 2026-12-22 06:58:33 UTC
+! easylist-31 2026-12-22 07:04:31 UTC
 ! https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
 ||0--0-0-0apache-metric-ejemplo.supertms.com^
 ||0--4.com^
