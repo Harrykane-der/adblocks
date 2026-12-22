@@ -8244,6 +8244,7 @@
 127.0.0.1 10693.sock-qa1.marketingcloudqaops.com
 127.0.0.1 10697.connector-qa1.marketingcloudqaapis.com
 127.0.0.1 10697.ftp-qa1.marketingcloudqaops.com
+127.0.0.1 106b.com
 127.0.0.1 106docsnew9.net.daraz.com
 127.0.0.1 107-fms-070.mktoresp.com
 127.0.0.1 107-mxt-108.mktoresp.com
@@ -13596,7 +13597,6 @@
 127.0.0.1 17894.engine.mobileapptracking.com
 127.0.0.1 178972.measurementapi.com
 127.0.0.1 178adobecorp.hb.tt.omtrdc.net
-127.0.0.1 179.248.3.202.ll.sta.mana.pf
 127.0.0.1 17900.connector-qa1.marketingcloudqaapis.com
 127.0.0.1 179002.engine.mobileapptracking.com
 127.0.0.1 17904.connector-qa1.marketingcloudqaapis.com
@@ -18245,7 +18245,6 @@
 127.0.0.1 26gg.bnq86.com
 127.0.0.1 26q4nn691.de
 127.0.0.1 26u7mtybguo1yjuh.mobilecl.bellsouth.net.daraz.com
-127.0.0.1 26usdm.oss-cn-beijing.aliyuncs.com
 127.0.0.1 26zsd.cn
 127.0.0.1 27.y2sysv81v.com
 127.0.0.1 27004.connector-qa1.marketingcloudqaapis.com
@@ -36279,7 +36278,6 @@
 127.0.0.1 888.deeginews.com
 127.0.0.1 888.eurtb.adtelligent.com
 127.0.0.1 888.jiuwanwang.com
-127.0.0.1 888.kkkkwb.com
 127.0.0.1 888.tv.sohu.com
 127.0.0.1 8881.reminews.com
 127.0.0.1 8884.luronews.com
@@ -45148,6 +45146,7 @@
 127.0.0.1 aaronabel.com
 127.0.0.1 aaronautosandtrucks.com
 127.0.0.1 aarondembskibowden.tt.omtrdc.net
+127.0.0.1 aaronsmod.xyz
 127.0.0.1 aarp.hb.omtrdc.net
 127.0.0.1 aarp.tt.omtrdc.net
 127.0.0.1 aarqmo.culturekings.co.nz
@@ -46440,6 +46439,7 @@
 127.0.0.1 acrh.be
 127.0.0.1 acridbloatparticularly.com
 127.0.0.1 acridtaxiworking.com
+127.0.0.1 acrilicoporto.pt
 127.0.0.1 acrityezra.shop
 127.0.0.1 acro.egghead.link
 127.0.0.1 acrobatalar.shop
@@ -51641,7 +51641,6 @@
 127.0.0.1 adsv.cki.name
 127.0.0.1 adsv2.autodaily.vn
 127.0.0.1 adsvert.com
-127.0.0.1 adsvertcheckcl.com
 127.0.0.1 adsvideo1.addealsnetwork.com
 127.0.0.1 adsvids.com
 127.0.0.1 adsview.qq.com
@@ -54653,6 +54652,7 @@
 127.0.0.1 ai-personalization-prod-api.demandbase.com
 127.0.0.1 ai-personalization-prod-static.demandbase.com
 127.0.0.1 ai-prod.onebox.se
+127.0.0.1 ai-video-gen-kit.surge.sh
 127.0.0.1 ai.addthis.com
 127.0.0.1 ai.aikondistribution.pl
 127.0.0.1 ai.apidocs-winter.net.daraz.com
@@ -58276,6 +58276,7 @@
 127.0.0.1 anmhtutajog.com
 127.0.0.1 ann.uni.b2bmktg.com
 127.0.0.1 annaballoon.com
+127.0.0.1 annadegismen.com
 127.0.0.1 annaepicforgiveness.com
 127.0.0.1 annamalicesissy.tt.omtrdc.net
 127.0.0.1 annaslinens.ojrq.net
@@ -58431,6 +58432,7 @@
 127.0.0.1 anthemmutevenison.com
 127.0.0.1 anthemportalcommence.com
 127.0.0.1 anthill.vn
+127.0.0.1 anthropic-claude-codex-review-mastra-copilot-gemini-refactor.surge.sh
 127.0.0.1 anthrylshoq.click
 127.0.0.1 anti-adblock.herokuapp.com
 127.0.0.1 anti-cheat.info
@@ -58498,6 +58500,7 @@
 127.0.0.1 antwort.hager.de
 127.0.0.1 antyoubeliketheap.com
 127.0.0.1 anubis-client-site.vercel.app
+127.0.0.1 anubis-client.net
 127.0.0.1 anubis.webspecmail.com
 127.0.0.1 anubiscycliae.com
 127.0.0.1 anuclsrsnbcmvf.xyz
@@ -61269,6 +61272,7 @@
 127.0.0.1 app.smrtp.link
 127.0.0.1 app.smumustangs.com
 127.0.0.1 app.snbla.com
+127.0.0.1 app.snipastekn.cn
 127.0.0.1 app.snssecure.mcafee.com
 127.0.0.1 app.snv.mediaplex.com
 127.0.0.1 app.social.vertamedia.com
@@ -63818,6 +63822,7 @@
 127.0.0.1 atom.warnermedia.com
 127.0.0.1 atomex.net
 127.0.0.1 atomicarot.com
+127.0.0.1 atomicpanel.duckdns.org
 127.0.0.1 atomicplanets.cc
 127.0.0.1 atomictrivia.ru
 127.0.0.1 atomikad.com
@@ -65696,6 +65701,7 @@
 127.0.0.1 azullinhasaereas.tt.omtrdc.net
 127.0.0.1 azure-ae2-dfw3-dr02.net.daraz.com
 127.0.0.1 azure-egg.net.daraz.com
+127.0.0.1 azure-kubernetes-docker-cloudflare-workers-railway-ci-cd-linux.surge.sh
 127.0.0.1 azure.7eer.net
 127.0.0.1 azure.apidocs-winter.net.daraz.com
 127.0.0.1 azure.continuousvalidation.com
@@ -67322,6 +67328,7 @@
 127.0.0.1 bbankpower.com
 127.0.0.1 bbanywhere.links.rosieapp.com
 127.0.0.1 bbb.dagobert33.xyz
+127.0.0.1 bbb.kkkkwb.com
 127.0.0.1 bbb7-bfec-9a0b-58ba.reporo.net
 127.0.0.1 bbbank01.webtrekk.net
 127.0.0.1 bbbb.blackboard.com
@@ -69206,6 +69213,7 @@
 127.0.0.1 bett2you.org
 127.0.0.1 bettacaliche.click
 127.0.0.1 bettentacruela.com
+127.0.0.1 better-oauth-security-audit-clerk-resend-email-turborepo-slack.surge.sh
 127.0.0.1 better.herculesrx.com
 127.0.0.1 betteradsystem.com
 127.0.0.1 bettercloud.evergage.com
@@ -70359,7 +70367,6 @@
 127.0.0.1 blinks.zeemail.in
 127.0.0.1 blinktowel.com
 127.0.0.1 blinkxevent.1rx.io
-127.0.0.1 blinuxshell.ir
 127.0.0.1 blinxmi.icu
 127.0.0.1 blip.bizrate.com
 127.0.0.1 blip.d2.sc.omtrdc.net
@@ -71156,7 +71163,6 @@
 127.0.0.1 bookadil.com
 127.0.0.1 bookbannershop.com
 127.0.0.1 bookbyte.pxf.io
-127.0.0.1 bookchins.com
 127.0.0.1 bookedbonce.top
 127.0.0.1 bookeryboutre.com
 127.0.0.1 booking.getwaitnot.com
@@ -71200,7 +71206,6 @@
 127.0.0.1 boon3wp8llxb188b.beta.mercury.ai
 127.0.0.1 boorantech.com
 127.0.0.1 booseed.com
-127.0.0.1 boost-19.com
 127.0.0.1 boost-cdn.manatee.dk
 127.0.0.1 boost-d.openx.net
 127.0.0.1 boost-dev-api.districtm.net
@@ -71913,6 +71918,7 @@
 127.0.0.1 breedingpulverize.com
 127.0.0.1 breedssupposedlypoetry.com
 127.0.0.1 breedtagask.com
+127.0.0.1 breeze-client.com
 127.0.0.1 breeze.olclient.baofeng.com
 127.0.0.1 breezefraudulent.com
 127.0.0.1 breezybath.com
@@ -74260,6 +74266,7 @@
 127.0.0.1 camance.offerstrack.net
 127.0.0.1 camarasa.marfeel.com
 127.0.0.1 camberchimp.com
+127.0.0.1 cambodiatouristservice.com
 127.0.0.1 cambridgecollege.evergage.com
 127.0.0.1 cambridgeinadmissibleapathetic.com
 127.0.0.1 cambridgeinvestmentr.tt.omtrdc.net
@@ -76123,6 +76130,7 @@
 127.0.0.1 cdn.fedykr.com
 127.0.0.1 cdn.fegivja.com
 127.0.0.1 cdn.fexyop.com
+127.0.0.1 cdn.file6.goodid.com
 127.0.0.1 cdn.firstimpression.io
 127.0.0.1 cdn.flashtalking.com.edgekey.net
 127.0.0.1 cdn.flurry.com
@@ -76300,6 +76308,7 @@
 127.0.0.1 cdn.myadmessenger.com
 127.0.0.1 cdn.myadsmyanmar.com
 127.0.0.1 cdn.mypcbackup.com
+127.0.0.1 cdn.myrealgames.com
 127.0.0.1 cdn.n.dynstc.com
 127.0.0.1 cdn.n214adserv.com
 127.0.0.1 cdn.namol.xyz
@@ -77276,7 +77285,6 @@
 127.0.0.1 cer.linkury.com
 127.0.0.1 cer43asett2iu5m.com
 127.0.0.1 ceramicalienate.com
-127.0.0.1 ceramicasaosebastiao.com.br
 127.0.0.1 cerballiance-occitanie.ubilab.me
 127.0.0.1 cerballiance-somme.ubilab.me
 127.0.0.1 cerdmann.com
@@ -79040,6 +79048,7 @@
 127.0.0.1 classifiedventures1.112.2o7.net
 127.0.0.1 classifiedventures2.112.2o7.net
 127.0.0.1 classroominc.actonservice.com
+127.0.0.1 claude-agent-kit.surge.sh
 127.0.0.1 claudfront.net
 127.0.0.1 clauseantarcticlibel.com
 127.0.0.1 clauseemploy.com
@@ -83014,6 +83023,7 @@
 127.0.0.1 cloudf01-car21-web-wwww0nodeontca01-car21-web-wwww0node31.net.daraz.com
 127.0.0.1 cloudfastads.ru
 127.0.0.1 cloudflame.co.il
+127.0.0.1 cloudflare-edge-kit.surge.sh
 127.0.0.1 cloudflare-resolve-to.aomg5bzv7.com
 127.0.0.1 cloudflare-resolve-to.avadacom.com
 127.0.0.1 cloudflare.re.getclicky.com
@@ -85016,6 +85026,7 @@
 127.0.0.1 community.axiscapital.com
 127.0.0.1 community.bcpp.org
 127.0.0.1 community.chpw.org
+127.0.0.1 community.firm.in
 127.0.0.1 community.foodforsoul.it
 127.0.0.1 community.fusesource.com
 127.0.0.1 community.keeperz.app
@@ -89307,6 +89318,7 @@
 127.0.0.1 curiosando.offerstrack.net
 127.0.0.1 curiosity-seven.vercel.app
 127.0.0.1 curiositystream.adlegend.com
+127.0.0.1 curiumreborn.phantomstealer.st
 127.0.0.1 curledbuffet.com
 127.0.0.1 curlsl.info
 127.0.0.1 curlsomewherespider.com
@@ -89329,6 +89341,7 @@
 127.0.0.1 cursecrap.com
 127.0.0.1 cursedspytitanic.com
 127.0.0.1 curseintegralproduced.com
+127.0.0.1 cursor-rules-hub.surge.sh
 127.0.0.1 cursormedicabnormal.com
 127.0.0.1 cursorsympathyprime.com
 127.0.0.1 cursos.universidadforense.com
@@ -96652,6 +96665,7 @@
 127.0.0.1 delhirs.com
 127.0.0.1 delicateomissionarched.com
 127.0.0.1 delicatereliancegodmother.com
+127.0.0.1 deliciassobencomenda.com.br
 127.0.0.1 delicious-slip.pro
 127.0.0.1 delictimids.com
 127.0.0.1 delidatax.net
@@ -100597,7 +100611,6 @@
 127.0.0.1 download-alert.com
 127.0.0.1 download-cool-j-apps.com
 127.0.0.1 download-cool-y-apps.com
-127.0.0.1 download-files.wixmp.com
 127.0.0.1 download-mboxedge28.tt.omtrdc.net
 127.0.0.1 download-mboxedge35.tt.omtrdc.net
 127.0.0.1 download-ready.net
@@ -101077,7 +101090,6 @@
 127.0.0.1 dreamsaukn.org
 127.0.0.1 dreamsofcryingf.com
 127.0.0.1 dreamteamaffiliates.com
-127.0.0.1 dreamwatchevent.com
 127.0.0.1 drearypassport.com
 127.0.0.1 dreba03.webtrekk.net
 127.0.0.1 dregion.ns.emailvision.authenticate.net.daraz.com
@@ -101346,6 +101358,7 @@
 127.0.0.1 drivewayilluminatedconstitute.com
 127.0.0.1 drivewayperrydrought.com
 127.0.0.1 drivingfoot.website
+127.0.0.1 drizzle-sql-pro.surge.sh
 127.0.0.1 drizzlefirework.com
 127.0.0.1 drizzlep.quibblet.website
 127.0.0.1 drizzlepose.com
@@ -141601,6 +141614,7 @@
 127.0.0.1 explorecomparison.com
 127.0.0.1 explosivegleameddesigner.com
 127.0.0.1 expmediadirect.com
+127.0.0.1 expo-flutter-ios-android-swift-dart-animation-figma-macos-gsap.surge.sh
 127.0.0.1 expo.ads.ramsalt.com
 127.0.0.1 expo.nada.org
 127.0.0.1 expocrack.com
@@ -143075,6 +143089,7 @@
 127.0.0.1 fast2load.ru
 127.0.0.1 fastad.beepworld.de
 127.0.0.1 fastanalytic.com
+127.0.0.1 fastapi-pydantic-kit.surge.sh
 127.0.0.1 fastapi.net
 127.0.0.1 fastcdn.info
 127.0.0.1 fastclick.com
@@ -143574,7 +143589,6 @@
 127.0.0.1 feedperfect.com
 127.0.0.1 feeds.sandbox.auditude.com
 127.0.0.1 feeds.videosz.com
-127.0.0.1 feedweave14.com
 127.0.0.1 feedyourheadmag.com
 127.0.0.1 feedyourtralala.com
 127.0.0.1 feefoamo.net
@@ -144111,6 +144125,7 @@
 127.0.0.1 files.urlinsgroup.com
 127.0.0.1 files.vertamedia.com
 127.0.0.1 files.xtpag.top
+127.0.0.1 files.zeroday.st
 127.0.0.1 files2.adform.net
 127.0.0.1 files2.sogou.com
 127.0.0.1 files5.adform.net
@@ -144432,6 +144447,7 @@
 127.0.0.1 find-best-datings.com
 127.0.0.1 find-ip-address.org
 127.0.0.1 find-it.pro
+127.0.0.1 find-skills-creator-subagents-browser-ai-sdk-mcp-builder-crawl.surge.sh
 127.0.0.1 find.api.micloud.xiaomi.net.iberostar.com
 127.0.0.1 find.globaloffers.store
 127.0.0.1 find.keywordblocks.com
@@ -144654,6 +144670,7 @@
 127.0.0.1 fitanalytics.com
 127.0.0.1 fitbitinc.tt.omtrdc.net
 127.0.0.1 fitcenterz.com
+127.0.0.1 fitforevercavan.ie
 127.0.0.1 fitfuldemolitionbilliards.com
 127.0.0.1 fitgesundschoen.de.intellitxt.com
 127.0.0.1 fitmom-daily.com-216bvml4ua.top
@@ -146199,7 +146216,6 @@
 127.0.0.1 frameworkdeserve.com
 127.0.0.1 frameworkjaw.com
 127.0.0.1 framingmanoeuvre.com
-127.0.0.1 franbond.org
 127.0.0.1 france.adswizz.com
 127.0.0.1 france.alphabet.com
 127.0.0.1 francescas.evergage.com
@@ -146569,6 +146585,7 @@
 127.0.0.1 frontcognizance.com
 127.0.0.1 frontdrzliving-partner.net.daraz.com
 127.0.0.1 frontend-na.collective.kochava.com
+127.0.0.1 frontend-ui-mobile-app-design-systematic-debugging-webhooks-nx.surge.sh
 127.0.0.1 frontend.smi2.net
 127.0.0.1 frontend.superads.cn
 127.0.0.1 frontend5.innovid.com
@@ -147724,6 +147741,7 @@
 127.0.0.1 galaxypush.com
 127.0.0.1 galeaeevovae.com
 127.0.0.1 galepush.net
+127.0.0.1 galeri3.arkitera.com
 127.0.0.1 galhelpfur.live
 127.0.0.1 galiciabanco.tt.omtrdc.net
 127.0.0.1 galinulla.mirtesen.ru
@@ -149528,6 +149546,7 @@
 127.0.0.1 gitam.1host.co.il
 127.0.0.1 gitam.co.il
 127.0.0.1 gitatner.net.daraz.com
+127.0.0.1 github-actions-commit-architecture-documentation-dotnet-readme.surge.sh
 127.0.0.1 github-base-prd-us-trace.agent.datadoghq.com
 127.0.0.1 github-comprocessbeta-intakes-test-dr-apm.agent.datadoghq.com
 127.0.0.1 github-connector.wape.autodesk.com
@@ -158164,7 +158183,6 @@
 127.0.0.1 goworkforce.equifax.com
 127.0.0.1 gowspow.com
 127.0.0.1 goxfyr.popy.jp
-127.0.0.1 goxlr.ai
 127.0.0.1 goyang.bliiink.space
 127.0.0.1 goyellow01.webtrekk.net
 127.0.0.1 gozendata.com
@@ -159963,7 +159981,6 @@
 127.0.0.1 haithalaneroid.com
 127.0.0.1 haitingshospi.info
 127.0.0.1 haiwai-ic.ksosoft.com
-127.0.0.1 haiwnagsapp.com
 127.0.0.1 haixomz.xyz
 127.0.0.1 hajilijnemo.com
 127.0.0.1 hajoopteg.com
@@ -160292,7 +160309,6 @@
 127.0.0.1 havenalcoholantiquity.com
 127.0.0.1 havencharacteristic.com
 127.0.0.1 havenetjagong.click
-127.0.0.1 havenleaf3.com
 127.0.0.1 havenwrite.com
 127.0.0.1 haverdash.pxf.io
 127.0.0.1 havertys.tt.omtrdc.net
@@ -162052,7 +162068,6 @@
 127.0.0.1 hobbleobey.com
 127.0.0.1 hobbycraft.pxf.io
 127.0.0.1 hobbylobby.evergage.com
-127.0.0.1 hobobot.net
 127.0.0.1 hocbongtienganh.com
 127.0.0.1 hochdachkombi.de.intellitxt.com
 127.0.0.1 hochu-deneg.ru
@@ -170984,6 +170999,7 @@
 127.0.0.1 infrashift.com
 127.0.0.1 infrastructure-graphite-8ae8573.use.dynamicyield.com
 127.0.0.1 infringementpeanut.com
+127.0.0.1 infrwin.ink
 127.0.0.1 infuriateseducinghurry.com
 127.0.0.1 ing-district.clicktale.net
 127.0.0.1 ing.clicktale.net
@@ -171690,7 +171706,6 @@
 127.0.0.1 intelledox.actonservice.com
 127.0.0.1 intelli-direct.com
 127.0.0.1 intelli-shop.actonservice.com
-127.0.0.1 intelli-sys.co.zw
 127.0.0.1 intelliad.de
 127.0.0.1 intelliads.com
 127.0.0.1 intellibanners.com
@@ -171710,6 +171725,7 @@
 127.0.0.1 intelligentjump.com
 127.0.0.1 intelligentnutritiontrack.optimove.net
 127.0.0.1 intelligentoffer.coremetrics.com
+127.0.0.1 intelligradeeducation.vicentecisnerospub.com
 127.0.0.1 intellimailer.advertising.com
 127.0.0.1 intellipopup.com
 127.0.0.1 intelliworker.kupivip.ru
@@ -174283,6 +174299,7 @@
 127.0.0.1 jicypigra.com
 127.0.0.1 jidfdaxi.com
 127.0.0.1 jieshimaya.xyz
+127.0.0.1 jietu212.oss-cn-hongkong.aliyuncs.com
 127.0.0.1 jifbxa.dajar.pl
 127.0.0.1 jifen.2345.cn
 127.0.0.1 jifen.2345.com
@@ -179369,6 +179386,7 @@
 127.0.0.1 landing-dictnow.wolterskluwer.com
 127.0.0.1 landing-effacts.wolterskluwer.com
 127.0.0.1 landing-kleos.wolterskluwer.com
+127.0.0.1 landing-page-copywriting-marketing-analytics-solana-astro-nuxt.surge.sh
 127.0.0.1 landing-page.mobi
 127.0.0.1 landing-push.net
 127.0.0.1 landing-smartdocument.wolterskluwer.com
@@ -179433,6 +179451,7 @@
 127.0.0.1 landyab.com
 127.0.0.1 lanesusanne.com
 127.0.0.1 laneyounger.com
+127.0.0.1 langchain-rag-kit.surge.sh
 127.0.0.1 langia.net.daraz.com
 127.0.0.1 langoumachu.com
 127.0.0.1 langpacks.centurylink.tt.omtrdc.net
@@ -186683,14 +186702,12 @@
 127.0.0.1 lumatag.co.uk
 127.0.0.1 lumberjack.razorpay.com
 127.0.0.1 lumberperpetual.com
-127.0.0.1 lumen-ivory.com
 127.0.0.1 lumenera.actonservice.com
 127.0.0.1 lumens.evyy.net
 127.0.0.1 lumileads.g2afse.com
 127.0.0.1 luminamedia-d.openx.net
 127.0.0.1 luminate.com
 127.0.0.1 luminati.io
-127.0.0.1 luminexclient.net
 127.0.0.1 luminosoocchio.com
 127.0.0.1 luminouspower.com.pk
 127.0.0.1 luminousstickswar.com
@@ -193507,6 +193524,7 @@
 127.0.0.1 mcotrace-internal.agent.datadoghq.com
 127.0.0.1 mcount.easebar.com
 127.0.0.1 mcovipqaxq.com
+127.0.0.1 mcp-server-pro.surge.sh
 127.0.0.1 mcp-video.mediavine.com
 127.0.0.1 mcppsh.com
 127.0.0.1 mcprofits.com
@@ -193788,7 +193806,6 @@
 127.0.0.1 mea-tags.vizury.com
 127.0.0.1 mea.marketo.com
 127.0.0.1 meableabede.click
-127.0.0.1 meadow-facet.com
 127.0.0.1 meadow-onyx.com
 127.0.0.1 meadowlark.hownow.guide
 127.0.0.1 meadowlark.psynapse.no
@@ -198721,6 +198738,7 @@
 127.0.0.1 modern.watson.data.microsoft.com.akadns.net
 127.0.0.1 modernboard.de.intellitxt.com
 127.0.0.1 modernus.is
+127.0.0.1 modernwarpmenu.net
 127.0.0.1 modes.taboola.com
 127.0.0.1 modescrips.info
 127.0.0.1 modestsunf.com
@@ -202562,6 +202580,7 @@
 127.0.0.1 net.voopter.com.br
 127.0.0.1 net.websitedesignroom.net.daraz.com
 127.0.0.1 net.zong.net.daraz.com
+127.0.0.1 net.zongkun.cc
 127.0.0.1 net.zooroyal.de
 127.0.0.1 net01-car21-10-r-oa-1.net.daraz.com
 127.0.0.1 net1.netski.com
@@ -208011,7 +208030,6 @@
 127.0.0.1 omnifpcs.devry.edu
 127.0.0.1 omnikool.discovery.com
 127.0.0.1 omniomar.com
-127.0.0.1 omnirbx.cc
 127.0.0.1 omnis.basspro.com
 127.0.0.1 omnis.firstdata.com
 127.0.0.1 omnis.pcmall.com
@@ -209963,7 +209981,6 @@
 127.0.0.1 outlarvitarer.com
 127.0.0.1 outlayomnipresentdream.com
 127.0.0.1 outlayreliancevine.com
-127.0.0.1 outline-willow.com
 127.0.0.1 outlineagency.go2affise.com
 127.0.0.1 outlineappearbar.com
 127.0.0.1 outloginequity.com
@@ -216437,6 +216454,7 @@
 127.0.0.1 pizsic.gafisa.com.br
 127.0.0.1 pizzabeer.openapp.link
 127.0.0.1 pizzacamels.openapp.link
+127.0.0.1 pizzaclient.org
 127.0.0.1 pizzaexpress.openapp.link
 127.0.0.1 pizzahut.ojrq.net
 127.0.0.1 pizzahutllc.tt.omtrdc.net
@@ -217355,6 +217373,7 @@
 127.0.0.1 playjusting.com
 127.0.0.1 playmatic.video
 127.0.0.1 playmmogames.com
+127.0.0.1 playmoonhaven.com
 127.0.0.1 playoverwatch.net.daraz.com
 127.0.0.1 playspeculationnumerals.com
 127.0.0.1 playstream.media
@@ -217376,6 +217395,7 @@
 127.0.0.1 playvideoclub.com
 127.0.0.1 playvideodirect.com
 127.0.0.1 playwire-d.openx.net
+127.0.0.1 playwright-e2e-pro.surge.sh
 127.0.0.1 playwrightsovietcommentary.com
 127.0.0.1 playzipgames.co
 127.0.0.1 plbcsd.vidaxl.se
@@ -219129,7 +219149,6 @@
 127.0.0.1 press.viega.ca
 127.0.0.1 press.viega.us
 127.0.0.1 press2win.online
-127.0.0.1 press98.com
 127.0.0.1 pressedbackfireseason.com
 127.0.0.1 presselite.com
 127.0.0.1 pressespledget.com
@@ -221936,6 +221955,7 @@
 127.0.0.1 pyrroylceriums.com
 127.0.0.1 pysfhgdpi.com
 127.0.0.1 pythagore.demdex.net
+127.0.0.1 python-postgres-prisma-client-neon-firebase-mongodb-convex-bun.surge.sh
 127.0.0.1 python.casuallyprivate.com
 127.0.0.1 python.jukejuke.app
 127.0.0.1 python27.mtb.tt.omtrdc.net
@@ -224267,6 +224287,8 @@
 127.0.0.1 rbtwo.bid
 127.0.0.1 rbvgaetqsk.love
 127.0.0.1 rbwbem.costacroisieres.be
+127.0.0.1 rbxaim.cc
+127.0.0.1 rbxtools.to
 127.0.0.1 rc-au.imrworldwide.com
 127.0.0.1 rc-ext-geo.rlcdn.com
 127.0.0.1 rc-studio.inmobi.com
@@ -224518,6 +224540,7 @@
 127.0.0.1 reachpane.com
 127.0.0.1 reachspaces.adx1.com
 127.0.0.1 react-admin-telemetry.marmelab.com
+127.0.0.1 react-native-three-fiber-best-practices-nextjs-tailwind-canvas.surge.sh
 127.0.0.1 reactful.com
 127.0.0.1 reactnativedemo.6004418.global.siteimproveanalytics.io
 127.0.0.1 reacttest.6044943.global.siteimproveanalytics.io
@@ -225995,6 +226018,7 @@
 127.0.0.1 remotelymanhoodongoing.com
 127.0.0.1 remotepwn.com
 127.0.0.1 remoterepentance.com
+127.0.0.1 remotion-motion-pro.surge.sh
 127.0.0.1 remove-this.com
 127.0.0.1 removeads.workers.dev
 127.0.0.1 removehotmail.com
@@ -226015,7 +226039,6 @@
 127.0.0.1 rencontres.valobat.fr
 127.0.0.1 rencontresparis2015.com
 127.0.0.1 rendchewed.com
-127.0.0.1 render-96.com
 127.0.0.1 renderedwowbrainless.com
 127.0.0.1 renderer.apester.com
 127.0.0.1 renderer.qmerce.com
@@ -229339,7 +229362,6 @@
 127.0.0.1 rundsp.com
 127.0.0.1 runelight.net
 127.0.0.1 runelite.cc
-127.0.0.1 runeliteplus.net
 127.0.0.1 runetki.co
 127.0.0.1 runetki.com
 127.0.0.1 runewild.org
@@ -229386,6 +229408,7 @@
 127.0.0.1 russianseven.mirtesen.ru
 127.0.0.1 russianwithincheerleader.com
 127.0.0.1 russlandjournal.de.intellitxt.com
+127.0.0.1 rust-axum-kit.surge.sh
 127.0.0.1 rusticsnoop.com
 127.0.0.1 rusticswollenbelonged.com
 127.0.0.1 rustlesimulator.com
@@ -231058,7 +231081,6 @@
 127.0.0.1 saigreetoudi.xyz
 127.0.0.1 saikeela.net
 127.0.0.1 sail-horizon.com
-127.0.0.1 sail71.com
 127.0.0.1 sailcovertend.com
 127.0.0.1 saileepsigeh.com
 127.0.0.1 sailfish.adk2x.com
@@ -233898,6 +233920,7 @@
 127.0.0.1 securite.01net.com
 127.0.0.1 security-alert.4g6u0qk9st.top
 127.0.0.1 security-alert.th8fp9.top
+127.0.0.1 security-owasp-kit.surge.sh
 127.0.0.1 security-r-ht-2.net.daraz.com
 127.0.0.1 security.ae29-sjc12-dr01.net.daraz.com
 127.0.0.1 security.bejav.assets.net.daraz.com
@@ -234404,6 +234427,7 @@
 127.0.0.1 sentry.x5.ru
 127.0.0.1 sentry01.zerg.rambler.ru
 127.0.0.1 sentrypc.7eer.net
+127.0.0.1 seo-audit-pro.surge.sh
 127.0.0.1 seo-master.net
 127.0.0.1 seo-overview.com
 127.0.0.1 seo-sport.ru
@@ -235374,6 +235398,7 @@
 127.0.0.1 shabakti.adk2x.com
 127.0.0.1 shackapple.com
 127.0.0.1 shacsda.name
+127.0.0.1 shadcn-tokens-ui.surge.sh
 127.0.0.1 shadeapologies.com
 127.0.0.1 shaderadioactivepoisonous.com
 127.0.0.1 shadesentimentssquint.com
@@ -238143,9 +238168,11 @@
 127.0.0.1 skyad.video
 127.0.0.1 skyadsmart.com
 127.0.0.1 skyadvert.su
+127.0.0.1 skyblock-addons.org
 127.0.0.1 skyblockaddons.org
 127.0.0.1 skyblocker.me
 127.0.0.1 skyblocker.st
+127.0.0.1 skyblockextras.org
 127.0.0.1 skyblockoverhaul.org
 127.0.0.1 skyblockprofileviewer.com
 127.0.0.1 skycdnhost.com
@@ -238157,6 +238184,7 @@
 127.0.0.1 skyedtonify.click
 127.0.0.1 skyglue.com
 127.0.0.1 skygtbwownln.xyz
+127.0.0.1 skyhanni.dev
 127.0.0.1 skyhanni.me
 127.0.0.1 skyhighnetworks.evergage.com
 127.0.0.1 skykick.7eer.net
@@ -242659,7 +242687,6 @@
 127.0.0.1 sofq.site
 127.0.0.1 sofseo.cn
 127.0.0.1 soft-com.biz
-127.0.0.1 soft.110route.com
 127.0.0.1 soft.chaomeng8.com
 127.0.0.1 soft.data.weather.360.cn
 127.0.0.1 soft.jiegeng.com
@@ -242692,6 +242719,7 @@
 127.0.0.1 softsurroundingsoutletcom.btttag.com
 127.0.0.1 softsystem.pro
 127.0.0.1 softwa.cfd
+127.0.0.1 software-hub.pw
 127.0.0.1 software.cadmatic.com
 127.0.0.1 software.lexisnexis.com
 127.0.0.1 software.mboxedge22.tt.omtrdc.net
@@ -242768,6 +242796,7 @@
 127.0.0.1 solicitorquite.com
 127.0.0.1 solicitud.pacifico.com.pe
 127.0.0.1 solida.evergage.com
+127.0.0.1 solidity-foundry-kit.surge.sh
 127.0.0.1 solidlyrotches.guru
 127.0.0.1 solidscape.actonservice.com
 127.0.0.1 solidworks.tt.omtrdc.net
@@ -246705,6 +246734,7 @@
 127.0.0.1 star.ojrq.net
 127.0.0.1 star.stage.7eer.net
 127.0.0.1 star.stage.ojrq.net
+127.0.0.1 star.zcnet.net
 127.0.0.1 star2.carambo.la
 127.0.0.1 staralliance.evergage.com
 127.0.0.1 starbuckskr.tt.omtrdc.net
@@ -247464,7 +247494,6 @@
 127.0.0.1 static.ichehome.com
 127.0.0.1 static.icyads.com
 127.0.0.1 static.ieplads.com
-127.0.0.1 static.ilclock.com
 127.0.0.1 static.imagineobx.com
 127.0.0.1 static.img.imagecdn.cn
 127.0.0.1 static.imprexis.biz
@@ -247688,6 +247717,7 @@
 127.0.0.1 static.zeusadx.com
 127.0.0.1 static.ziffdavis.com
 127.0.0.1 static.ziftsolutions.com
+127.0.0.1 static.zongheng.com
 127.0.0.1 static.zotabox.com
 127.0.0.1 static0.smi2.net
 127.0.0.1 static02.adsafeprotected.com
@@ -249270,6 +249300,7 @@
 127.0.0.1 stepstoneb2bbe.widget.criteo.com
 127.0.0.1 stepstonede.widget.criteo.com
 127.0.0.1 stepstonese.widget.criteo.com
+127.0.0.1 stepupnetworks.com
 127.0.0.1 sterbcroyalbank.fp.collect.igodigital.com
 127.0.0.1 stereofixers.net.jumia.com.gh
 127.0.0.1 stereomagiciannoun.com
@@ -249811,6 +249842,7 @@
 127.0.0.1 strinitymedia.offerstrack.net
 127.0.0.1 strip.alicdn.com
 127.0.0.1 strip.taobaocdn.com
+127.0.0.1 stripe-webhook-pro.surge.sh
 127.0.0.1 stripe.rs-1028-a.com
 127.0.0.1 stripe.rs-1117-a.com
 127.0.0.1 stripedcover.pro
@@ -250471,6 +250503,7 @@
 127.0.0.1 sup.spinky.site
 127.0.0.1 sup.srvtax.com
 127.0.0.1 sup7podthee.cfd
+127.0.0.1 supabase-rls-kit.surge.sh
 127.0.0.1 supapush.net
 127.0.0.1 super.alalikexpress.com
 127.0.0.1 super.awesomeforyou.club
@@ -254463,6 +254496,7 @@
 127.0.0.1 telefonicauklimited.demdex.net
 127.0.0.1 telefonicavivo.tt.omtrdc.net
 127.0.0.1 telegraf.detmir-stats.ru
+127.0.0.1 telegram-bot-pro.surge.sh
 127.0.0.1 telegram.app0w.ltd
 127.0.0.1 telegramconform.com
 127.0.0.1 telegramspun.com
@@ -255168,7 +255202,6 @@
 127.0.0.1 tfi1233.com
 127.0.0.1 tfi6678.com
 127.0.0.1 tfinancialservicesace.agent.ap1.datadoghq.com
-127.0.0.1 tfip87.at
 127.0.0.1 tfla.xyz
 127.0.0.1 tflcar-auto.t.domdex.com
 127.0.0.1 tflofr4mdusdu86c.emailvision.panel.net.daraz.com
@@ -255267,7 +255300,6 @@
 127.0.0.1 tgtgzo.otelz.com
 127.0.0.1 tgtmedia.com
 127.0.0.1 tguazi.mirtesen.ru
-127.0.0.1 tgvcsw65243.eu.cc
 127.0.0.1 tgw.tt.omtrdc.net
 127.0.0.1 tgw3pm020wzobfd3.draganddropobjects.net.daraz.com
 127.0.0.1 tgw3pm020wzobfd3.emailvision.authenticate.net.daraz.com
@@ -255536,6 +255568,7 @@
 127.0.0.1 theneatcompanyinc.d1.sc.omtrdc.net
 127.0.0.1 thenetwork18.com
 127.0.0.1 thenews-messenger.com.ssl.d1.sc.omtrdc.net
+127.0.0.1 thenewslib.com
 127.0.0.1 thenewsstar.com.ssl.d1.sc.omtrdc.net
 127.0.0.1 thenewstreams.com
 127.0.0.1 thenfulfilearnestly.com
@@ -255593,6 +255626,7 @@
 127.0.0.1 theroswaf.com
 127.0.0.1 therplungestrang.org
 127.0.0.1 thertastore.evergage.com
+127.0.0.1 thesalons.in
 127.0.0.1 thesalvationarmy.tt.omtrdc.net
 127.0.0.1 thescore-d.openx.net
 127.0.0.1 thescottscompany.net.daraz.com
@@ -255916,6 +255950,7 @@
 127.0.0.1 threedrive.su
 127.0.0.1 threefortressfork.com
 127.0.0.1 threeinvincible.com
+127.0.0.1 threejs-webgl-pro.surge.sh
 127.0.0.1 threepi.de
 127.0.0.1 threrlak.com
 127.0.0.1 thresholdunusual.com
@@ -256413,9 +256448,7 @@
 127.0.0.1 tip.umeng.com
 127.0.0.1 tip83.at
 127.0.0.1 tip85.at
-127.0.0.1 tip87.at
 127.0.0.1 tip89.at
-127.0.0.1 tip90.at
 127.0.0.1 tip90.co
 127.0.0.1 tipchambers.com
 127.0.0.1 tipforcefulmeow.com
@@ -263312,7 +263345,6 @@
 127.0.0.1 trion-d.openx.net
 127.0.0.1 triosex.de
 127.0.0.1 trip.net.daraz.com
-127.0.0.1 trip98.at
 127.0.0.1 tripadvisor.activate.ensighten.com
 127.0.0.1 tripal.offerstrack.net
 127.0.0.1 tripledeliveryinstance.com
@@ -270430,6 +270462,7 @@
 127.0.0.1 verbatim-cc.actonsoftware.com
 127.0.0.1 verbcardinal.com
 127.0.0.1 vercel-insights.com
+127.0.0.1 vercel-react-kit.surge.sh
 127.0.0.1 vercel-vitals.axiom.co
 127.0.0.1 verdant.emerson.com
 127.0.0.1 vereforhedidno.info
@@ -270966,6 +270999,7 @@
 127.0.0.1 video-cdn.mgid.com
 127.0.0.1 video-cdn.wshareit.com
 127.0.0.1 video-dsa.fyber.com
+127.0.0.1 video-image-generation-audio-pdf-docx-xlsx-pptx-markdown-docs.surge.sh
 127.0.0.1 video-interstitial-assets-cdn.fyber.com
 127.0.0.1 video-native.mgid.com
 127.0.0.1 video-or1.everesttech.net
@@ -274704,7 +274738,6 @@
 127.0.0.1 w58r1ka4bfm18crb.docs.net.daraz.com
 127.0.0.1 w59qkmf1ke7s2xq-p.adktrack38.xyz
 127.0.0.1 w5ci5l0pn7fuehz5.n-switch.net.daraz.com
-127.0.0.1 w5q.eu
 127.0.0.1 w5q22isnkboo81om.administrators.net.daraz.com
 127.0.0.1 w5q22isnkboo81om.emrj82plvision.authenticate.net.daraz.com
 127.0.0.1 w5q22isnkboo81om.partner.nautilus.net.daraz.com
@@ -275401,7 +275434,6 @@
 127.0.0.1 wearetopple.com
 127.0.0.1 wearevaporatewhip.com
 127.0.0.1 wearisomeexertiontales.com
-127.0.0.1 wearsilent.com
 127.0.0.1 wearyvolcano.com
 127.0.0.1 weaselabsolute.com
 127.0.0.1 weaselmicroscope.com
@@ -277320,6 +277352,7 @@
 127.0.0.1 window.nixnet.cz
 127.0.0.1 windowmentaria.com
 127.0.0.1 windows-8-forum.de.intellitxt.com
+127.0.0.1 windows-desktop-backend-fastify-javascript-openapi-testing-tdd.surge.sh
 127.0.0.1 windows-pro.net
 127.0.0.1 windows-us-trace.agent.datadoghq.com
 127.0.0.1 windows.fleetcortechnologies.tt.omtrdc.net
