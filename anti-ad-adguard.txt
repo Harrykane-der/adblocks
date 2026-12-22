@@ -1,11 +1,11 @@
 !Title: anti-AD for AdGuard
-!Version: 20261222070512359670019
-!Last modified: Tue Dec 22 07:05:12 UTC 2026
-!Updated: 2026-12-22T07:05:12+00:00
+!Version: 20261222071445591062727
+!Last modified: Tue Dec 22 07:14:45 UTC 2026
+!Updated: 2026-12-22T07:14:45+00:00
 !Expires: 4 days
 !Homepage: https://anti-ad.net/
 !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
-!Total lines: 642067
+!Total lines: 642070
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -111615,6 +111615,7 @@
 ||cfg.me^
 ||www2.cfgi.com^
 ||cfgjchwhixigr.online^
+||cfgkhqevfgchx.website^
 ||metrics.cfgonline.com^
 ||cfgqshboimq.com^
 ||cfgr1.com^
@@ -138426,6 +138427,7 @@
 ||cqyhd.com^
 ||cqyifcjecyqhu.website^
 ||cqyj3ii7r.com^
+||cqyntsriepbch.site^
 ||cqyscx.com^
 ||m.cqytjzgc.com^
 ||cqyzh88.com^
@@ -432292,6 +432294,7 @@
 ||pketred.com^
 ||info.pkf-japan.com^
 ||pkfgxpgftniet.online^
+||pkfhhajyhbxuq.site^
 ||claudio.pkfinder.ch^
 ||analytics.pkfs.fr^
 ||info.pkfsp.com^

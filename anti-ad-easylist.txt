@@ -1,9 +1,9 @@
 !Title: anti-AD
-!Version: 20261222150458
+!Version: 20261222151435
 !Homepage: https://github.com/privacy-protection-tools/anti-AD
 !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 !!!This list only applies to "AdGuard Home".
-!Total lines: 614596
+!Total lines: 614599
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -106437,6 +106437,7 @@
 ||cfg.me^
 ||www2.cfgi.com^
 ||cfgjchwhixigr.online^
+||cfgkhqevfgchx.website^
 ||cfgqshboimq.com^
 ||cfgr1.com^
 ||cfgr2.com^
@@ -132034,6 +132035,7 @@
 ||cqyhd.com^
 ||cqyifcjecyqhu.website^
 ||cqyj3ii7r.com^
+||cqyntsriepbch.site^
 ||cqyscx.com^
 ||m.cqytjzgc.com^
 ||cqyzh88.com^
@@ -413378,6 +413380,7 @@
 ||pketred.com^
 ||info.pkf-japan.com^
 ||pkfgxpgftniet.online^
+||pkfhhajyhbxuq.site^
 ||claudio.pkfinder.ch^
 ||info.pkfsp.com^
 ||pkfuxvbk.xyz^

@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222150510
+#VER=20261222151443
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644408
+#TOTAL_LINES=644411
 
 #RULE-SET,AntiAd,REJECT
 payload:
@@ -111866,6 +111866,7 @@ payload:
   - '+.cfg.me'
   - '+.www2.cfgi.com'
   - '+.cfgjchwhixigr.online'
+  - '+.cfgkhqevfgchx.website'
   - '+.metrics.cfgonline.com'
   - '+.cfgqshboimq.com'
   - '+.cfgr1.com'
@@ -138767,6 +138768,7 @@ payload:
   - '+.cqyhd.com'
   - '+.cqyifcjecyqhu.website'
   - '+.cqyj3ii7r.com'
+  - '+.cqyntsriepbch.site'
   - '+.cqyscx.com'
   - '+.m.cqytjzgc.com'
   - '+.cqyzh88.com'
@@ -433758,6 +433760,7 @@ payload:
   - '+.pketred.com'
   - '+.info.pkf-japan.com'
   - '+.pkfgxpgftniet.online'
+  - '+.pkfhhajyhbxuq.site'
   - '+.claudio.pkfinder.ch'
   - '+.analytics.pkfs.fr'
   - '+.info.pkfsp.com'

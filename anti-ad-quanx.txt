@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222150512
+#VER=20261222151445
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644408
+#TOTAL_LINES=644411
 host-suffix,0--4.com,reject
 host-suffix,0--d.com,reject
 host-suffix,0-0-0checkmate.com,reject
@@ -111863,6 +111863,7 @@ host-suffix,cffpng.com,reject
 host-suffix,cfg.me,reject
 host-suffix,www2.cfgi.com,reject
 host-suffix,cfgjchwhixigr.online,reject
+host-suffix,cfgkhqevfgchx.website,reject
 host-suffix,metrics.cfgonline.com,reject
 host-suffix,cfgqshboimq.com,reject
 host-suffix,cfgr1.com,reject
@@ -138764,6 +138765,7 @@ host-suffix,cqygmb.com,reject
 host-suffix,cqyhd.com,reject
 host-suffix,cqyifcjecyqhu.website,reject
 host-suffix,cqyj3ii7r.com,reject
+host-suffix,cqyntsriepbch.site,reject
 host-suffix,cqyscx.com,reject
 host-suffix,m.cqytjzgc.com,reject
 host-suffix,cqyzh88.com,reject
@@ -433755,6 +433757,7 @@ host-suffix,cc.pkesports.cn,reject
 host-suffix,pketred.com,reject
 host-suffix,info.pkf-japan.com,reject
 host-suffix,pkfgxpgftniet.online,reject
+host-suffix,pkfhhajyhbxuq.site,reject
 host-suffix,claudio.pkfinder.ch,reject
 host-suffix,analytics.pkfs.fr,reject
 host-suffix,info.pkfsp.com,reject
