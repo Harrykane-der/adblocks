@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222154819
+#VER=20261222155824
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644272
+#TOTAL_LINES=644275
 host-suffix,0--4.com,reject
 host-suffix,0--d.com,reject
 host-suffix,0-0-0checkmate.com,reject
@@ -98644,6 +98644,7 @@ host-suffix,bvycqrmqlqvp.com,reject
 host-suffix,bvyhpxikzylmn.space,reject
 host-suffix,bvyutpbsok.com,reject
 host-suffix,data-be8e6a7af1.bvz.at,reject
+host-suffix,bvzfejcwokwdo.site,reject
 host-suffix,bvzrtsy.buzz,reject
 host-suffix,bvzzcqfalsend.space,reject
 host-suffix,sst.bw-pflegestuetzpunkte.de,reject
@@ -116918,6 +116919,7 @@ host-suffix,cipustar.com,reject
 host-suffix,ciqfawsa.in,reject
 host-suffix,ciqienbotnrri.site,reject
 host-suffix,ciqifxatuzxby.space,reject
+host-suffix,ciqiqypdpxuux.space,reject
 host-suffix,ciqtracking.com,reject
 host-suffix,ciqzagzwao.com,reject
 host-suffix,x-storage-a1.cir.io,reject
@@ -412303,6 +412305,7 @@ host-suffix,log-kdckqdcjqwranmcbaqaqmsmqlfvsyh.opalooman.com,reject
 host-suffix,data.opalpackaging.com,reject
 host-suffix,opalpineforge.info,reject
 host-suffix,opalquill.com,reject
+host-suffix,opalsmiched.click,reject
 host-suffix,opalstride.digital,reject
 host-suffix,opaltradeviax.org,reject
 host-suffix,opalvalleyforge.live,reject

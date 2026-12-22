@@ -1,9 +1,9 @@
 !Title: anti-AD
-!Version: 20261222154807
+!Version: 20261222155813
 !Homepage: https://github.com/privacy-protection-tools/anti-AD
 !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 !!!This list only applies to "AdGuard Home".
-!Total lines: 614460
+!Total lines: 614463
 @@||5471782.fls.doubleclick.net^
 @@||a.sellpoint.net^
 @@||aax-fe.amazon.co.jp^
@@ -93877,6 +93877,7 @@
 ||bvyhpxikzylmn.space^
 ||bvyutpbsok.com^
 ||data-be8e6a7af1.bvz.at^
+||bvzfejcwokwdo.site^
 ||bvzrtsy.buzz^
 ||bvzzcqfalsend.space^
 ||sst.bw-pflegestuetzpunkte.de^
@@ -111236,6 +111237,7 @@
 ||ciqfawsa.in^
 ||ciqienbotnrri.site^
 ||ciqifxatuzxby.space^
+||ciqiqypdpxuux.space^
 ||ciqtracking.com^
 ||ciqzagzwao.com^
 ||x-storage-a1.cir.io^
@@ -393204,6 +393206,7 @@
 ||data.opalpackaging.com^
 ||opalpineforge.info^
 ||opalquill.com^
+||opalsmiched.click^
 ||opalstride.digital^
 ||opaltradeviax.org^
 ||opalvalleyforge.live^

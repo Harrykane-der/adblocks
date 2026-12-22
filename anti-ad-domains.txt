@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222154813
+#VER=20261222155819
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=763323
+#TOTAL_LINES=763326
 0--4.com
 0--d.com
 0-0-0checkmate.com
@@ -119966,6 +119966,7 @@ bvycqrmqlqvp.com
 bvyhpxikzylmn.space
 bvyutpbsok.com
 data-be8e6a7af1.bvz.at
+bvzfejcwokwdo.site
 bvzrtsy.buzz
 bvzzcqfalsend.space
 sst.bw-pflegestuetzpunkte.de
@@ -140482,6 +140483,7 @@ cipustar.com
 ciqfawsa.in
 ciqienbotnrri.site
 ciqifxatuzxby.space
+ciqiqypdpxuux.space
 ciqtracking.com
 ciqzagzwao.com
 x-storage-a1.cir.io
@@ -506765,6 +506767,7 @@ log-kdckqdcjqwranmcbaqaqmsmqlfvsyh.opalooman.com
 data.opalpackaging.com
 opalpineforge.info
 opalquill.com
+opalsmiched.click
 opalstride.digital
 opaltradeviax.org
 opalvalleyforge.live
