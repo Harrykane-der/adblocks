@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222144026
+#VER=20261222144949
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644404
+#TOTAL_LINES=644407
 host-suffix,0--4.com,reject
 host-suffix,0--d.com,reject
 host-suffix,0-0-0checkmate.com,reject
@@ -298543,6 +298543,7 @@ host-suffix,jjwlgscgtvuvo.space,reject
 host-suffix,jjwoingzwrjgc.website,reject
 host-suffix,hitcount.jjwxc.net,reject
 host-suffix,jjxcwurdtouaw.online,reject
+host-suffix,jjxfgoxkekwzw.space,reject
 host-suffix,1234.jjxgly.com,reject
 host-suffix,jjxipmaerbtdj.online,reject
 host-suffix,jjxsdkphpcwu.com,reject
@@ -342208,6 +342209,7 @@ host-suffix,lzbwepa.top,reject
 host-suffix,lzcr41vbp.com,reject
 host-suffix,lzd2024.com,reject
 host-suffix,lzdjxp.icu,reject
+host-suffix,lzdmbrdgkzqyq.space,reject
 host-suffix,lzduxwzbqqlyx.space,reject
 host-suffix,lzdxkstfottwm.space,reject
 host-suffix,lzegjbhetdfak.site,reject
@@ -394794,6 +394796,7 @@ host-suffix,go.nhfishercats.com,reject
 host-suffix,nhfkuabmtisjt.online,reject
 host-suffix,stats.nhg.org,reject
 host-suffix,nhgbdjs.com,reject
+host-suffix,nhgeedbrhdgxe.website,reject
 host-suffix,email.nhgives.org,reject
 host-suffix,nhgmymxth.com,reject
 host-suffix,dns1.nhgnet.de,reject

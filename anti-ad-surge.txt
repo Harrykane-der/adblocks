@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222144015
+#VER=20261222144939
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644404
+#TOTAL_LINES=644407
 DOMAIN-SUFFIX,0--4.com
 DOMAIN-SUFFIX,0--d.com
 DOMAIN-SUFFIX,0-0-0checkmate.com
@@ -298543,6 +298543,7 @@ DOMAIN-SUFFIX,jjwlgscgtvuvo.space
 DOMAIN-SUFFIX,jjwoingzwrjgc.website
 DOMAIN-SUFFIX,hitcount.jjwxc.net
 DOMAIN-SUFFIX,jjxcwurdtouaw.online
+DOMAIN-SUFFIX,jjxfgoxkekwzw.space
 DOMAIN-SUFFIX,1234.jjxgly.com
 DOMAIN-SUFFIX,jjxipmaerbtdj.online
 DOMAIN-SUFFIX,jjxsdkphpcwu.com
@@ -342208,6 +342209,7 @@ DOMAIN-SUFFIX,lzbwepa.top
 DOMAIN-SUFFIX,lzcr41vbp.com
 DOMAIN-SUFFIX,lzd2024.com
 DOMAIN-SUFFIX,lzdjxp.icu
+DOMAIN-SUFFIX,lzdmbrdgkzqyq.space
 DOMAIN-SUFFIX,lzduxwzbqqlyx.space
 DOMAIN-SUFFIX,lzdxkstfottwm.space
 DOMAIN-SUFFIX,lzegjbhetdfak.site
@@ -394794,6 +394796,7 @@ DOMAIN-SUFFIX,go.nhfishercats.com
 DOMAIN-SUFFIX,nhfkuabmtisjt.online
 DOMAIN-SUFFIX,stats.nhg.org
 DOMAIN-SUFFIX,nhgbdjs.com
+DOMAIN-SUFFIX,nhgeedbrhdgxe.website
 DOMAIN-SUFFIX,email.nhgives.org
 DOMAIN-SUFFIX,nhgmymxth.com
 DOMAIN-SUFFIX,dns1.nhgnet.de

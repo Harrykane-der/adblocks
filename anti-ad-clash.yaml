@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222144024
+#VER=20261222144947
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644404
+#TOTAL_LINES=644407
 
 #RULE-SET,AntiAd,REJECT
 payload:
@@ -298546,6 +298546,7 @@ payload:
   - '+.jjwoingzwrjgc.website'
   - '+.hitcount.jjwxc.net'
   - '+.jjxcwurdtouaw.online'
+  - '+.jjxfgoxkekwzw.space'
   - '+.1234.jjxgly.com'
   - '+.jjxipmaerbtdj.online'
   - '+.jjxsdkphpcwu.com'
@@ -342211,6 +342212,7 @@ payload:
   - '+.lzcr41vbp.com'
   - '+.lzd2024.com'
   - '+.lzdjxp.icu'
+  - '+.lzdmbrdgkzqyq.space'
   - '+.lzduxwzbqqlyx.space'
   - '+.lzdxkstfottwm.space'
   - '+.lzegjbhetdfak.site'
@@ -394797,6 +394799,7 @@ payload:
   - '+.nhfkuabmtisjt.online'
   - '+.stats.nhg.org'
   - '+.nhgbdjs.com'
+  - '+.nhgeedbrhdgxe.website'
   - '+.email.nhgives.org'
   - '+.nhgmymxth.com'
   - '+.dns1.nhgnet.de'
