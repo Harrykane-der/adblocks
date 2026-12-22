@@ -124,8 +124,7 @@ jobs:
 
     - name: Update website files
       run: |
-        cp -f ./master/anti-ad-sing-box.srs ./website/adblock_adguard.srs
-
+        [ -f "./master/anti-ad-sing-box.srs" ] && cp -f ./master/anti-ad-sing-box.srs ./website/adblock_adguard.srs
 
     - name: Commit to website
       working-directory: website
