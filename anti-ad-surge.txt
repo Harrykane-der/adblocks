@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222154104
+#VER=20261222154809
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644271
+#TOTAL_LINES=644272
 DOMAIN-SUFFIX,0--4.com
 DOMAIN-SUFFIX,0--d.com
 DOMAIN-SUFFIX,0-0-0checkmate.com
@@ -576960,6 +576960,7 @@ DOMAIN-SUFFIX,uxfvatxoqvrpf.space
 DOMAIN-SUFFIX,uxgipzzehpttp.online
 DOMAIN-SUFFIX,email.notifications.uxhack.co
 DOMAIN-SUFFIX,email.uxhack.co
+DOMAIN-SUFFIX,uxhbodopmowti.website
 DOMAIN-SUFFIX,uxhcxaomrnyqc.space
 DOMAIN-SUFFIX,uxhlmiaogsckg.online
 DOMAIN-SUFFIX,uxif.net

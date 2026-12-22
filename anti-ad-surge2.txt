@@ -1,7 +1,7 @@
 #TITLE=anti-AD
-#VER=20261222154106
+#VER=20261222154811
 #URL=https://github.com/privacy-protection-tools/anti-AD
-#TOTAL_LINES=644271
+#TOTAL_LINES=644272
 
 #DOMAIN-SET,https://anti-ad.net/surge2.txt,REJECT
 .0--4.com
@@ -576962,6 +576962,7 @@
 .uxgipzzehpttp.online
 .email.notifications.uxhack.co
 .email.uxhack.co
+.uxhbodopmowti.website
 .uxhcxaomrnyqc.space
 .uxhlmiaogsckg.online
 .uxif.net
