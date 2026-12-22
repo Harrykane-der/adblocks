@@ -65,7 +65,6 @@ jobs:
     - name: Get source code from website
       uses: actions/checkout@v7
       with:
-        token: ${{ secrets.PERSON_TOKEN }}
         repository: Harrykane-der/ruleset-for-singbox-and-mihomo
         ref: rule_set
         path: website
