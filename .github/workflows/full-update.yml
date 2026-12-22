@@ -66,8 +66,8 @@ jobs:
       uses: actions/checkout@v7
       with:
         token: ${{ secrets.PERSON_TOKEN }}
-        repository: privacy-protection-tools/anti-ad.github.io
-        ref: master
+        repository: Harrykane-der/ruleset-for-singbox-and-mihomo
+        ref: rule_set
         path: website
 
     - name: Install sing-box
@@ -124,19 +124,18 @@ jobs:
 
     - name: Update website files
       run: |
-        cp -f ./master/anti-ad-easylist.txt ./website/docs/easylist.txt
-        cp -f ./master/anti-ad-easylist.txt.md5 ./website/docs/easylist.txt.md5
-        cp -f ./master/anti-ad-adguard.txt ./website/docs/adguard.txt
-        cp -f ./master/anti-ad-adguard.txt.md5 ./website/docs/adguard.txt.md5
-        cp -f ./master/adblock-for-dnsmasq.conf ./website/docs/dnsmasq.conf
-        cp -f ./master/adblock-for-dnsmasq.conf ./website/docs/anti-ad-for-dnsmasq.conf
-        cp -f ./master/anti-ad-smartdns.conf ./website/docs/anti-ad-for-smartdns.conf
-        cp -f ./master/anti-ad-surge.txt ./website/docs/surge.txt
-        cp -f ./master/anti-ad-surge2.txt ./website/docs/surge2.txt
-        cp -f ./master/anti-ad-clash.yaml ./website/docs/clash.yaml
-        cp -f ./master/anti-ad-domains.txt ./website/docs/domains.txt
-        [ -s './master/anti-ad-sing-box.srs' ] && cp -f ./master/anti-ad-sing-box.srs ./website/docs/anti-ad-sing-box.srs
-        [ -s './master/anti-ad-mihomo.mrs' ] && cp -f ./master/anti-ad-mihomo.mrs ./website/docs/mihomo.mrs
+        cp -f ./master/anti-ad-easylist.txt
+        cp -f ./master/anti-ad-easylist.txt.md5
+        cp -f ./master/anti-ad-adguard.txt
+        cp -f ./master/anti-ad-adguard.txt.md5
+        cp -f ./master/adblock-for-dnsmasq.conf 
+        cp -f ./master/adblock-for-dnsmasq.conf
+        cp -f ./master/anti-ad-smartdns.conf 
+        cp -f ./master/anti-ad-surge.txt 
+        cp -f ./master/anti-ad-surge2.txt 
+        cp -f ./master/anti-ad-clash.yaml 
+        cp -f ./master/anti-ad-domains.txt 
+        [ -s './master/anti-ad-sing-box.srs' ] && cp -f ./master/anti-ad-sing-box.srs ./website/adblock_adguard.srs
 
     - name: Commit to website
       working-directory: website
