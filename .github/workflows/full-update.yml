@@ -52,7 +52,7 @@ jobs:
         git push
 
   sync:
-    if: github.repository == 'privacy-protection-tools/anti-AD'
+    if: github.repository == 'Harrykane-der/adblocks'
     needs: full-build
     runs-on: ubuntu-latest
     steps:
