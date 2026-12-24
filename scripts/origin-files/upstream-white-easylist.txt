@@ -1,4 +1,4 @@
-! easylist-0 2026-12-22 23:41:41 UTC
+! easylist-0 2026-12-24 06:34:47 UTC
 ! https://easylist-downloads.adblockplus.org/easylist.txt
 @@||2chmatome2.jp/images/sp/320x250.png$~third-party
 @@||47news.jp/static/special/*/300x250_640x480.webp$~third-party
@@ -300,7 +300,7 @@
 @@||youchien.net/css/ad_side.css$~third-party
 @@||yuru-mbti.com/static/css/adsense.css$~third-party
 @@||zeebiz.com/ads/$image,~third-party
-! easylist-1 2026-12-22 23:41:41 UTC
+! easylist-1 2026-12-24 06:34:48 UTC
 ! https://filters.adtidy.org/windows/filters/224_optimized.txt
 @@||10010.cn^*/ad
 @@||10086.cn/framework/modules/sdc.js
@@ -328,7 +328,6 @@
 @@||520cc.cc/jspopunder.
 @@||520cc.cc^*/ad.php
 @@||52zy.com/gg/
-@@||58cdn.com.cn/tuiguang/center/
 @@||58huanbao.com/skin/defaultcs2660/images/ad
 @@||5w8.fun/myads/img/*.gif
 @@||7m.cn/v2/js/analyse.js
@@ -385,9 +384,9 @@
 @@||autoimg.cn/bi/common/pvevent_all_
 @@||avgle.com/embed/$genericblock,generichide
 @@||bagehd.com/iplookup.
+@@||baidu.com/share/count?
 @@||baidu.com/static/touch/js/lib/fingerprint.js$~third-party
 @@||baixing.net/combine/*,/css/ad-
-@@||bcebos.com/static/translation/widget/translate/output/AdBanner/AdBanner.js
 @@||bdimg.com/static/wapwenku/static/common/widget/share/share_
 @@||bdimg.com/static/wkcore/widget/adControl/adControl_
 @@||bdstatic.com/??*,*,*,
@@ -409,7 +408,6 @@
 @@||changyan.sohu.com/debug/cookie?
 @@||cheshi-img.com/ad/csad_2019.js
 @@||china.com/dianbo/adv1.xml
-@@||chinacourt.gov.cn/share/jquery/plugins/adbox/
 @@||chinamobile.com^*/ad$~third-party
 @@||chinatimes.com/css-main/ad.css
 @@||citytalk.tw/js/ct/common/v3/ui/fblike/FBLike.html
@@ -457,14 +455,11 @@
 @@||feilusw.com/search.html$genericblock,generichide
 @@||fengkongcloud.com/fpv2.js
 @@||firefox.com.cn/media/img/mozcn/spread/468-60-
-@@||fltaradio.com/js/ads.js
 @@||flyert.com/plug/socialShare/js/social-share.
 @@||fotor.com.cn/static/web/share/js/
-@@||freereceivesms.com/weborama.js
 @@||fscinda.com/ad/$~third-party
 @@||g.alicdn.com/??*/criteo
 @@||g.alicdn.com^*/banner_ad_
-@@||gameflier.com/ad/
 @@||gamersky.com/Common/GetHits.aspx?
 @@||gamersky.com^*/dhgame_
 @@||geekbang.org/resource/image/ad/14/addb521e20de1a302206f4286eac3914.png
@@ -488,13 +483,10 @@
 @@||google.ru/translate_$media,third-party,xmlhttprequest
 @@||google.sn/translate_$media,third-party,xmlhttprequest
 @@||google.so/translate_$media,third-party,xmlhttprequest
-@@||gov.cn/scripts/Comm/AdRotator.js
 @@||gtimg.cn/qz-proj/wy-pc-v3/static/img/svg/icon-share-
 @@||guahao.cn/common/js/plugins/fingerprint.js
-@@||guancha.cn/ad/m_
 @@||hanjubaike.com^$script,~third-party
 @@||hanjuwang.com^$script,~third-party
-@@||haokoubei.top/sz/tos_v_f.js
 @@||hboav.com/guga/ads.js
 @@||hboav.com/guga/images/20201021.jpg
 @@||hboav.com/js/wlfloat.js
@@ -510,7 +502,6 @@
 @@||huke88.com^*-tracking.js
 @@||ibf.tw/user/plugins/webtech-topbar/fuckadblock.js
 @@||ibon.com.tw/imageserver/images/ad_file/
-@@||icantw.com/platform/cover_ad/cover_ad.js
 @@||icbc.com.cn/ICBC_ADJS/
 @@||icbc.com.cn/Portal_Resources/Common/AdCss/
 @@||icbc.com.cn/Portal_Resources/Common/AdRes/
@@ -530,7 +521,6 @@
 @@||jd.com/setCookie?
 @@||jianshu.com/asimov/ab_test/info
 @@||jiayuan.com^*/pv.js
-@@||jjjgame.com/plus/ad_
 @@||jswenhui.com^*/ad/
 @@||jsxx.gds.edu.cn^$genericblock
 @@||kaitao.cn/public/wenda/ad/css/ds-un-detail.css
@@ -577,7 +567,6 @@
 @@||piaotia.com/scripts/readindex/tongji.js
 @@||pingan.com^*/rrweb-record-
 @@||pingjs.qq.com^$~third-party
-@@||poedb.tw/js/adsbygoogle.js
 @@||poedb.tw^*ad$script,~third-party
 @@||popart.hk/newweb/$generichide
 @@||potalapalace.cn/upload/images/advertise/picture/131030000583.jpg
@@ -631,16 +620,14 @@
 @@||translate.googleapis.com/translate_
 @@||trip-jam.com/resources/js/adsense.js
 @@||tt1069.com/adserv.js
-@@||tt1069.com/advert.js
 @@||tt1069.com/dfp.
 @@||tvb.com/social/share_
-@@||tvb.com^*/videojs.ads.
 @@||udn.com/mall/images/spacer.gif?
-@@||ujinbi.com/UpLoadFile/guanggao/
 @@||video.520cc.cc/ad.php|
 @@||vipstatic.com/img/share/blank.png
 @@||viu.com^*/tracking/
 @@||ware.shop.jd.com^$genericblock,generichide
+@@||wegame.com.cn/helper/$generichide
 @@||weibo.com/share/share.php$generichide
 @@||weiyun001.com/banner_ads.js
 @@||wenxuecity.com/include/editor/*/media/ad/
@@ -658,11 +645,11 @@
 @@||yunjiema.top/static/js/wpsafelink.js
 @@||zjjcxy.cn^*/ad.css?$stylesheet
 @@||zpmobi.cn^*/ad.css?$stylesheet
-! easylist-2 2026-12-22 23:41:43 UTC
+! easylist-2 2026-12-24 06:34:50 UTC
 ! https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt
 @@||lancdn.com/landian/public/js/ads.js
 @@||th7.cn/sanda2015/css/ads.js
-! easylist-3 2026-12-22 23:41:43 UTC
+! easylist-3 2026-12-24 06:34:50 UTC
 ! https://easylist.to/easylist/fanboy-annoyance.txt
 @@||192.168.*/privacy_policy.js$~third-party
 @@||3332222.ru/cookie-popup.$~third-party
@@ -855,6 +842,7 @@
 @@||malighting.com/_assets/*-cookie-banner.json$~third-party
 @@||maloja.de/collection/js/bootstrap-cookie-consent-settings.js$~third-party
 @@||mediateurfevad.fr/wp-content/plugins/CookieInfo/js/CookieInfo.js$~third-party
+@@||mein.simplygreen.de/js/lib/cookieconsent.js
 @@||meine.postbank.de/*-cookieDisclaimer-*.json$~third-party,xmlhttprequest
 @@||meineems.entega.de/js/lib/cookieconsent.js
 @@||meltyblood.typelumina.com/resources/img/common/$image,~third-party
@@ -1032,7 +1020,7 @@
 @@||zensus2022.de/SiteGlobals/Modules/CookieBanner/*/CookieBanner.json?$~third-party,xmlhttprequest
 @@||zoo-frankfurt.de/bundles/chcookieconsent/js/cookie_consent.js$~third-party
 @@||zoominfo.com/_next/*/privacy-policy.json$~third-party
-! easylist-4 2026-12-22 23:41:43 UTC
+! easylist-4 2026-12-24 06:34:51 UTC
 ! https://easylist.to/easylist/easyprivacy.txt
 @@||10086.cn/framework/modules/sdc.js$script,~third-party
 @@||1trackapp.com/static/tracking/$script,stylesheet,~third-party
@@ -1282,6 +1270,7 @@
 @@||pals.pa.gov/vendor/analytics/$~third-party
 @@||parcel.app/webtrack.php?$~third-party
 @@||pay.citylink.pro/stats/services/$~third-party
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||pcoptimizedsettings.com/wp-content/plugins/koko-analytics/$~third-party
 @@||pcoptimizedsettings.com/wp-content/uploads/breeze/google/gtag.js$~third-party
 @@||petdrugsonline.co.uk/scripts/gtm.js$~third-party
@@ -1417,7 +1406,7 @@
 @@||zinro.net/m/log.php
 @@||zoominfo.com/c/amplitude-js$script,~third-party
 @@||zs.com/scripts/analytics/pageview.js$~third-party
-! easylist-5 2026-12-22 23:41:43 UTC
+! easylist-5 2026-12-24 06:34:51 UTC
 ! https://raw.githubusercontent.com/banbendalao/ADgk/master/ADgk.txt
 @@||114la.com/|
 @@||17173im.allyes.com^
@@ -1503,15 +1492,15 @@
 @@||xmxing.net^
 @@||xsc.lise.edu.cn/ad/
 @@||zbj.com^
-! easylist-6 2026-12-22 23:41:44 UTC
+! easylist-6 2026-12-24 06:34:51 UTC
 ! https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt
-! easylist-7 2026-12-22 23:41:44 UTC
+! easylist-7 2026-12-24 06:34:51 UTC
 ! https://abp.oisd.nl/basic/
-! easylist-8 2026-12-22 23:41:46 UTC
+! easylist-8 2026-12-24 06:34:53 UTC
 ! https://big.oisd.nl/
-! easylist-9 2026-12-22 23:41:49 UTC
+! easylist-9 2026-12-24 06:34:56 UTC
 ! https://github.com/privacy-protection-tools/anti-AD/raw/refs/heads/master/anti-ad-adguard.txt
-! easylist-10 2026-12-22 23:41:49 UTC
+! easylist-10 2026-12-24 06:34:56 UTC
 ! https://anti-ad.net/easylist.txt
 @@||ad-block.dns.adguard.com^
 @@||ad-gone.com^
@@ -1622,7 +1611,7 @@
 @@||widgets.wp.com^
 @@||www.fbsbx.com^
 @@||www.msftconnecttest.com^
-! easylist-11 2026-12-22 23:41:50 UTC
+! easylist-11 2026-12-24 06:34:56 UTC
 ! https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
 @@|ads.adsterra.com^|
 @@|adsterra.com^|
@@ -1838,7 +1827,7 @@
 @@||www.googleadservices.com^|
 @@||www.jdoqocy.com^|
 @@||www.statcounter.com^|
-! easylist-12 2026-12-22 23:41:51 UTC
+! easylist-12 2026-12-24 06:34:57 UTC
 ! https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt
 @@||bikroy.com/neo/bikroy-contactUs*-ads-$script,1p
 @@||bnet.163.com/
@@ -1860,12 +1849,12 @@
 @@||www.microsoft.com/onerfstatics/marketingsites-*/ad-$script
 @@||wx.qq.com/*/ad_$script
 @@||xxxy.jnu.edu.cn/_upload/tpl/08/ad/2221/template2221/$script
-! easylist-13 2026-12-22 23:41:51 UTC
+! easylist-13 2026-12-24 06:34:57 UTC
 ! https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/mv.txt
 @@||js.tv.itc.cn/gg.seed.js
 @@||log.mmstat.com/eg.js^$script
 @@||tb.mgtv.com/sdk/*/ad-sdk.js^$script
-! easylist-14 2026-12-22 23:41:51 UTC
+! easylist-14 2026-12-24 06:34:57 UTC
 ! https://easylist-downloads.adblockplus.org/antiadblockfilters.txt
 @@||animedigitalnetwork.fr/templates/*/js/advertising.min.js?$script,~third-party
 @@||ankrzkz.sbs/js/boxad.js?$script,~third-party
@@ -1901,20 +1890,20 @@
 @@||universfreebox.com/js/advertisement.js
 @@||wamiz.com/css/ads.css
 @@||zagaz.com/img/blogads.css
-! easylist-15 2026-12-22 23:41:53 UTC
+! easylist-15 2026-12-24 06:34:59 UTC
 ! https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt
-! easylist-16 2026-12-22 23:41:54 UTC
+! easylist-16 2026-12-24 06:35:00 UTC
 ! https://raw.githubusercontent.com/zsakvo/AdGuard-Custom-Rule/master/rule/zhihu.txt
 @@||www.zhihu.com/api/v4/search_v3*
-! easylist-17 2026-12-22 23:41:54 UTC
+! easylist-17 2026-12-24 06:35:00 UTC
 ! https://github.com/ilxp/koolproxy/raw/main/rules/daily.txt
-! easylist-18 2026-12-22 23:41:55 UTC
+! easylist-18 2026-12-24 06:35:00 UTC
 ! https://ublockorigin.pages.dev/filters/badware.txt
 @@||onelink.me/*://app/$doc
 @@||toss.onelink.me/*service.toss.im$doc,1p
-! easylist-19 2026-12-22 23:41:55 UTC
+! easylist-19 2026-12-24 06:35:00 UTC
 ! https://gitcdn.link/cdn/uBlockOrigin/uAssetsCDN/main/filters/privacy.txt
-! easylist-20 2026-12-22 23:41:55 UTC
+! easylist-20 2026-12-24 06:35:01 UTC
 ! https://ublockorigin.github.io/uAssets/filters/quick-fixes.txt
 @@||embed.wcostream.com^$script,1p
 @@||global.novelpia.com^$ghide
@@ -1933,11 +1922,11 @@
 @@||pahe.plus/links/go|$xhr,1p
 @@||pvpoke-re.com^$ghide
 @@||seir-sanduk.com^$script,1p
-! easylist-21 2026-12-22 23:41:55 UTC
+! easylist-21 2026-12-24 06:35:01 UTC
 ! https://cdn.statically.io/gh/uBlockOrigin/uAssetsCDN/main/filters/resource-abuse.txt
-! easylist-22 2026-12-22 23:41:55 UTC
+! easylist-22 2026-12-24 06:35:01 UTC
 ! https://gitcdn.link/cdn/uBlockOrigin/uAssetsCDN/main/filters/unbreak.txt
-! easylist-23 2026-12-22 23:41:55 UTC
+! easylist-23 2026-12-24 06:35:01 UTC
 ! https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockdns.txt
 @@||5471782.fls.doubleclick.net^
 @@||79423.analytics.edgekey.net^
@@ -2136,13 +2125,13 @@
 @@||www.statcounter.com^
 @@||wwwimage-tve.cbsstatic.com^
 @@||x2.ifengimg.com^
-! easylist-24 2026-12-22 23:41:56 UTC
+! easylist-24 2026-12-24 06:35:02 UTC
 ! https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/fqnovel-fxxk_ads
-! easylist-25 2026-12-22 23:41:57 UTC
+! easylist-25 2026-12-24 06:35:02 UTC
 ! https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/fq2.txt
-! easylist-26 2026-12-22 23:41:57 UTC
+! easylist-26 2026-12-24 06:35:02 UTC
 ! https://raw.githubusercontent.com/changzhaoCZ/fqnovel-adrules/refs/heads/main/qimao-ads
-! easylist-27 2026-12-22 23:41:57 UTC
+! easylist-27 2026-12-24 06:35:03 UTC
 ! https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt
 @@|ads.adsterra.com^|
 @@|adsterra.com^|
@@ -4700,11 +4689,11 @@
 @@||zoover.bannertrack.net/shared/bannerpages/darttagsbanner.aspx
 @@||zpmobi.cn^*/ad.css?$stylesheet
 @@||zs.com/scripts/analytics/pageview.js$~third-party
-! easylist-28 2026-12-22 23:41:57 UTC
+! easylist-28 2026-12-24 06:35:03 UTC
 ! https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-ips.txt
-! easylist-29 2026-12-22 23:41:58 UTC
+! easylist-29 2026-12-24 06:35:03 UTC
 ! https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh-vpn-proxy-bypass.txt
-! easylist-30 2026-12-22 23:41:58 UTC
+! easylist-30 2026-12-24 06:35:03 UTC
 ! https://github.com/badmojr/1Hosts/raw/refs/heads/master/Xtra/adblock.txt
-! easylist-31 2026-12-22 23:41:58 UTC
+! easylist-31 2026-12-24 06:35:03 UTC
 ! https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt
