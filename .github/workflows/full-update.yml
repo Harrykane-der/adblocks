@@ -44,6 +44,8 @@ jobs:
       run: |
         mv -f ./adlist-maker/adblock-for-dnsmasq.conf ./master/
         mv -f ./adlist-maker/anti-ad-* ./master/
+        mv -f ./adlist-maker/mihomo.mrs ./master/
+        mv -f ./adlist-maker/anti-ad-sing-box.srs ./master/
         cd ./master
         git config user.email "action@github.com"
         git config user.name "GitHub Action[bot]"
