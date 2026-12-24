@@ -10,16 +10,16 @@
 
 | 文件 	| raw 	| 官网地址 	| 适用于 	|
 | --------------------------------	|:------------------:	| ----------------	|---------------------------------------------	|
-| `adblock-for-dnsmasq.conf` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/adblock-for-dnsmasq.conf) 	| [官网地址🚀](https://anti-ad.net/anti-ad-for-dnsmasq.conf) 	| dnsmasq及衍生版本 	|
-| `anti-ad-easylist.txt` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-easylist.txt) 	| [官网地址🚀](https://anti-ad.net/easylist.txt)	| AdGuardHome（DNS过滤） 	|
-| `anti-ad-adguard.txt` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt) 	| [官网地址🚀](https://anti-ad.net/adguard.txt)	| AdGuard（匹配整个URL的域名部分） 	|
-| `anti-ad-domains.txt` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt) 	| [官网地址🚀](https://anti-ad.net/domains.txt)	| Pi-Hole或其他工具（[白名单](https://raw.githubusercontent.com/privacy-protection-tools/dead-horse/master/anti-ad-white-list.txt)） 	|
-| `anti-ad-surge.txt` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge.txt) 	| [官网地址🚀](https://anti-ad.net/surge.txt)	| Surge或其他工具 	|
-| `anti-ad-surge2.txt` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-surge2.txt) 	| [官网地址🚀](https://anti-ad.net/surge2.txt)	| Surge或其他工具，DOMAIN-SET 格式性能更好 	|
-| `anti-ad-clash.yaml` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-clash.yaml) 	| [官网地址🚀](https://anti-ad.net/clash.yaml)	| Clash Premium 类似工具（[白名单](https://raw.githubusercontent.com/privacy-protection-tools/dead-horse/master/anti-ad-white-for-clash.yaml)）	|
-| `anti-ad-smartdns.conf` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-smartdns.conf) 	| [官网地址🚀](https://anti-ad.net/anti-ad-for-smartdns.conf) | SmartDNS（[白名单](https://raw.githubusercontent.com/privacy-protection-tools/dead-horse/master/anti-ad-white-for-smartdns.txt)） 	|
-| `anti-ad-sing-box.srs` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-ad.github.io/master/docs/anti-ad-sing-box.srs) 	| [官网地址🚀](https://anti-ad.net/anti-ad-sing-box.srs) 	| sing-box（二进制文件，需`1.10.0`及以上版本） 	|
-| `mihomo.mrs` 	| [link](https://raw.githubusercontent.com/privacy-protection-tools/anti-ad.github.io/master/docs/mihomo.mrs) 	| [官网地址🚀](https://anti-ad.net/mihomo.mrs) 	| mihomo（二进制文件，需`1.18.7`及以上版本） 	|
+| `adblock-for-dnsmasq.conf` 	| [link](https://github.com/Harrykane-der/adguard_rules/raw/refs/heads/master/adblock-for-dnsmasq.conf) 	| [官网地址🚀](https://anti-ad.net/anti-ad-for-dnsmasq.conf) 	| dnsmasq及衍生版本 	|
+| `anti-ad-easylist.txt` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-easylist.txt) 	| [官网地址🚀](https://anti-ad.net/easylist.txt)	| AdGuardHome（DNS过滤） 	|
+| `anti-ad-adguard.txt` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-adguard.txt) 	| [官网地址🚀](https://anti-ad.net/adguard.txt)	| AdGuard（匹配整个URL的域名部分） 	|
+| `anti-ad-domains.txt` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-domains.txt) 	| [官网地址🚀](https://anti-ad.net/domains.txt)	| Pi-Hole或其他工具（[白名单](https://raw.githubusercontent.com/privacy-protection-tools/dead-horse/master/anti-ad-white-list.txt)） 	|
+| `anti-ad-surge.txt` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-surge.txt) 	| [官网地址🚀](https://anti-ad.net/surge.txt)	| Surge或其他工具 	|
+| `anti-ad-surge2.txt` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-surge2.txt) 	| [官网地址🚀](https://anti-ad.net/surge2.txt)	| Surge或其他工具，DOMAIN-SET 格式性能更好 	|
+| `anti-ad-clash.yaml` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-clash.yaml) 	| [官网地址🚀](https://anti-ad.net/clash.yaml)	| Clash Premium 类似工具（[白名单](https://raw.githubusercontent.com/privacy-protection-tools/dead-horse/master/anti-ad-white-for-clash.yaml)） 	|
+| `anti-ad-smartdns.conf` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-smartdns.conf) 	| [官网地址🚀](https://anti-ad.net/anti-ad-for-smartdns.conf) | SmartDNS（[白名单](https://raw.githubusercontent.com/privacy-protection-tools/dead-horse/master/anti-ad-white-for-smartdns.txt)） 	|
+| `anti-ad-sing-box.srs` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/anti-ad-sing-box.srs) 	| [官网地址🚀](https://anti-ad.net/anti-ad-sing-box.srs) 	| sing-box（二进制文件，需`1.10.0`及以上版本） 	|
+| `mihomo.mrs` 	| [link](https://raw.githubusercontent.com/Harrykane-der/adguard_rules/master/mihomo.mrs) 	| [官网地址🚀](https://anti-ad.net/mihomo.mrs) 	| mihomo（二进制文件，需`1.18.7`及以上版本） 	|
 
 `anti-ad-easylist.txt` 包含正则规则，适用于 AdGuardHome，请勿在 AdGuard/uBlock Origin 等能够匹配 URL 路径的工具中使用（特定 URL 可能被错误拦截）
 
@@ -46,8 +46,6 @@
 - 重构工具`easylist-extend.php`，优化提升3倍执行效率
 - 修复一部分小bug
 - 开始支持[AdGuardHome新的modifiers](https://github.com/AdguardTeam/AdGuardHome/wiki/Hosts-Blocklists#modifiers)语法(目前测试阶段，adgh本身解析还有bug)
-
-#### [更多版本演进历史>>>](https://github.com/privacy-protection-tools/anti-AD/blob/master/changelog.md)
 
 ## 一些补充的话
 
