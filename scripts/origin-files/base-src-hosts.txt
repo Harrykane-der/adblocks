@@ -13542,6 +13542,7 @@
 127.0.0.1 178-78-235-121.customers.tt.omtrdc.net
 127.0.0.1 178-78-246-121.customers.tt.omtrdc.net
 127.0.0.1 178-78-274-126.customers.tt.omtrdc.net
+127.0.0.1 178.248.3.202.ll.sta.mana.pf
 127.0.0.1 1780.tt.omtrdc.net
 127.0.0.1 178026.engine.mobileapptracking.com
 127.0.0.1 17804.connector-qa1.marketingcloudqaapis.com
@@ -51642,7 +51643,6 @@
 127.0.0.1 adsv.cki.name
 127.0.0.1 adsv2.autodaily.vn
 127.0.0.1 adsvert.com
-127.0.0.1 adsvertcheckcl.com
 127.0.0.1 adsvideo1.addealsnetwork.com
 127.0.0.1 adsvids.com
 127.0.0.1 adsview.qq.com
@@ -52956,7 +52956,6 @@
 127.0.0.1 aefonline.actonsoftware.com
 127.0.0.1 aeg-d.openx.net
 127.0.0.1 aegagrilariats.top
-127.0.0.1 aegis.best
 127.0.0.1 aegis.qq.com
 127.0.0.1 aegis.trovo.live
 127.0.0.1 aego.minedia.com
@@ -60145,6 +60144,7 @@
 127.0.0.1 apk.fgzba.com
 127.0.0.1 apk.gelinboer.cn
 127.0.0.1 apk.idate520.com
+127.0.0.1 apk.maarifnucore.biz.id
 127.0.0.1 apk.mtb.tt.omtrdc.net
 127.0.0.1 apk.shouji.koowo.com
 127.0.0.1 apk.supfast.net
@@ -62184,7 +62184,6 @@
 127.0.0.1 aqf-4.tlnk.io
 127.0.0.1 aqhz.xyz
 127.0.0.1 aqi.wd.amberweather.com
-127.0.0.1 aqianniao.com
 127.0.0.1 aqiemc.xyz
 127.0.0.1 aqjbfed.com
 127.0.0.1 aqkh1zlabkvz8tdu.net.daraz.com
@@ -71092,6 +71091,7 @@
 127.0.0.1 bomp.odmedia.net
 127.0.0.1 bonad.io
 127.0.0.1 bonafides.club
+127.0.0.1 bonboncraft.com
 127.0.0.1 bonch1.adriver.ru
 127.0.0.1 bond.iad-03.braze.com
 127.0.0.1 bondagecoexist.com
@@ -73655,6 +73655,7 @@
 127.0.0.1 c2.hostcon.st
 127.0.0.1 c2.l.qq.com
 127.0.0.1 c2.lifestyleguideusa.com
+127.0.0.1 c2.mc-live.online
 127.0.0.1 c2.mouseflow.com
 127.0.0.1 c2.newamericancenter.com
 127.0.0.1 c2.popads.net
@@ -83428,7 +83429,6 @@
 127.0.0.1 cm1.topcontentss.com
 127.0.0.1 cm2.adform.net
 127.0.0.1 cm3.adform.net
-127.0.0.1 cm49.cc.cd
 127.0.0.1 cm8.lycos.com
 127.0.0.1 cma.kargo.com
 127.0.0.1 cma01.webtrekk.net
@@ -97900,7 +97900,6 @@
 127.0.0.1 dha-115-118.tt.omtrdc.net
 127.0.0.1 dha-50-120.tt.omtrdc.net
 127.0.0.1 dha-95-96.tt.omtrdc.net
-127.0.0.1 dha6211.synology.me
 127.0.0.1 dhadbeensoattr.info
 127.0.0.1 dhads.net
 127.0.0.1 dhaganddhopobjects.net.daraz.com
@@ -99327,7 +99326,6 @@
 127.0.0.1 dl-test.rivafashion.com
 127.0.0.1 dl-vip.bav.baidu.com
 127.0.0.1 dl-vip.pcfaster.baidu.co.th
-127.0.0.1 dl.1003b.56a.com
 127.0.0.1 dl.2345.cn
 127.0.0.1 dl.2345.com
 127.0.0.1 dl.4kporn.xxx
@@ -100643,7 +100641,6 @@
 127.0.0.1 download.fuyuncc.com
 127.0.0.1 download.gameanalytics.com
 127.0.0.1 download.getneema.com
-127.0.0.1 download.haozip.com
 127.0.0.1 download.headhelp.io
 127.0.0.1 download.helponymous.com
 127.0.0.1 download.howtosellahouse.info
@@ -101087,7 +101084,6 @@
 127.0.0.1 dreamsaukn.org
 127.0.0.1 dreamsofcryingf.com
 127.0.0.1 dreamteamaffiliates.com
-127.0.0.1 dreamwatchevent.com
 127.0.0.1 drearypassport.com
 127.0.0.1 dreba03.webtrekk.net
 127.0.0.1 dregion.ns.emailvision.authenticate.net.daraz.com
@@ -101112,6 +101108,7 @@
 127.0.0.1 drfoou.urbanstore.cz
 127.0.0.1 drgenov.com
 127.0.0.1 drgsdocker.ns.emailvision.authenticate.net.daraz.com
+127.0.0.1 drhenrylopez.com
 127.0.0.1 drhouseforum.de.intellitxt.com
 127.0.0.1 dribbleads.com
 127.0.0.1 dribturbot.com
@@ -102471,7 +102468,6 @@
 127.0.0.1 dw4nrdxyqm36ya1r.nautilus.net.daraz.com
 127.0.0.1 dw4nrdxyqm36ya1r.patner.net.daraz.com
 127.0.0.1 dw55pg05c2rl5.cloudfront.net
-127.0.0.1 dw7ibk87023bonus.top
 127.0.0.1 dw7u.hotelsbarriere.com
 127.0.0.1 dw7vmlojkx16k.cloudfront.net
 127.0.0.1 dw85st0ijc8if.cloudfront.net
@@ -105527,7 +105523,6 @@
 127.0.0.1 electosake.com
 127.0.0.1 electramote.com
 127.0.0.1 electranowel.com
-127.0.0.1 electri.billregulator.com
 127.0.0.1 electric-contest.pro
 127.0.0.1 electricalbicyclelistnonfiction.com
 127.0.0.1 electricalsedate.com
@@ -142314,7 +142309,6 @@
 127.0.0.1 faberadv01.webtrekk.net
 127.0.0.1 fabfurnish01.webtrekk.net
 127.0.0.1 fabindiagroup.net.daraz.com
-127.0.0.1 fable-shine.com
 127.0.0.1 fabletics-influencer.pxf.io
 127.0.0.1 fabletics.7eer.net
 127.0.0.1 fabric.io
@@ -143875,6 +143869,7 @@
 127.0.0.1 ffmenbershipgarena.com
 127.0.0.1 ffmenberzship-garena.com
 127.0.0.1 ffofcetgurwrd.com
+127.0.0.1 ffokikll.cliudbet.com
 127.0.0.1 ffpxhn.minigold.co.kr
 127.0.0.1 ffr.actonservice.com
 127.0.0.1 ffre.ffrepair.com
@@ -144089,7 +144084,6 @@
 127.0.0.1 file.ipinyou.com.cn
 127.0.0.1 file.message.cnzz.com
 127.0.0.1 file.net.daraz.com
-127.0.0.1 file.uhsea.com
 127.0.0.1 filea.ns.emailvision.net.daraz.com
 127.0.0.1 filebanner.com
 127.0.0.1 filecontrol.ru
@@ -147736,7 +147730,6 @@
 127.0.0.1 galaxypush.com
 127.0.0.1 galeaeevovae.com
 127.0.0.1 galepush.net
-127.0.0.1 galeri3.arkitera.com
 127.0.0.1 galhelpfur.live
 127.0.0.1 galiciabanco.tt.omtrdc.net
 127.0.0.1 galinulla.mirtesen.ru
@@ -148059,6 +148052,7 @@
 127.0.0.1 gatewey.net
 127.0.0.1 gather.donga.com
 127.0.0.1 gatherjames.com
+127.0.0.1 gathkenya.com
 127.0.0.1 gatoareewhee.net
 127.0.0.1 gator.com
 127.0.0.1 gatr.hit.gemius.pl
@@ -171704,6 +171698,7 @@
 127.0.0.1 intelledox.actonservice.com
 127.0.0.1 intelli-direct.com
 127.0.0.1 intelli-shop.actonservice.com
+127.0.0.1 intelli-sys.co.zw
 127.0.0.1 intelliad.de
 127.0.0.1 intelliads.com
 127.0.0.1 intellibanners.com
@@ -172097,6 +172092,7 @@
 127.0.0.1 invitewingorphan.com
 127.0.0.1 invitrogen.tt.omtrdc.net
 127.0.0.1 inviziads.com
+127.0.0.1 invmove.com
 127.0.0.1 invoc.us
 127.0.0.1 invoca.net
 127.0.0.1 invoca.solutions
@@ -181039,7 +181035,6 @@
 127.0.0.1 light-coat.pro
 127.0.0.1 lightadmin-core.14686.global.siteimproveanalytics.io
 127.0.0.1 lightbox.unbounce.com
-127.0.0.1 lightcord.net
 127.0.0.1 lightenintimacy.com
 127.0.0.1 lighterthinnerstronger.fiber-line.com
 127.0.0.1 lightfoot.top
@@ -185641,7 +185636,6 @@
 127.0.0.1 lonazia.xyz
 127.0.0.1 london-mboxedge28.tt.omtrdc.net
 127.0.0.1 london.masterofcity.com
-127.0.0.1 londonairportstransfer.co.uk
 127.0.0.1 lonebeacon.actonservice.com
 127.0.0.1 loneday.com
 127.0.0.1 loneextreme.pro
@@ -186709,7 +186703,6 @@
 127.0.0.1 luminati.io
 127.0.0.1 luminexclient.net
 127.0.0.1 luminosoocchio.com
-127.0.0.1 luminouspower.com.pk
 127.0.0.1 luminousstickswar.com
 127.0.0.1 lumitos.com
 127.0.0.1 lumnstoodthe.info
@@ -187786,6 +187779,7 @@
 127.0.0.1 m.jinhuizhibo.com
 127.0.0.1 m.jioeg.com
 127.0.0.1 m.jkert.com
+127.0.0.1 m.jkoa.co.kr
 127.0.0.1 m.jkuok.com
 127.0.0.1 m.jlkja.com
 127.0.0.1 m.jltdbyq.com
@@ -200224,7 +200218,6 @@
 127.0.0.1 multimedia.netplusentremont.ch
 127.0.0.1 multiply.crwdcntrl.net
 127.0.0.1 multiregionca.intentmedia.net
-127.0.0.1 multiroblx.com
 127.0.0.1 multisetup.pro
 127.0.0.1 multistore.getsocial.io
 127.0.0.1 multiupload.com
@@ -200722,6 +200715,7 @@
 127.0.0.1 my.promo.skf.com
 127.0.0.1 my.propellerads.com
 127.0.0.1 my.rapidrecon.com
+127.0.0.1 my.robifirex.com
 127.0.0.1 my.rtmark.net
 127.0.0.1 my.showin.gs
 127.0.0.1 my.shymilftube.com
@@ -204086,6 +204080,7 @@
 127.0.0.1 noafoaji.xyz
 127.0.0.1 noahedu.adsame.com
 127.0.0.1 noahilum.net
+127.0.0.1 noammaddons.org
 127.0.0.1 noamskyblock.com
 127.0.0.1 noapeveety.top
 127.0.0.1 noapsovochu.net
@@ -217887,6 +217882,7 @@
 127.0.0.1 policy.video.iqiyi.com
 127.0.0.1 policycounsel.org
 127.0.0.1 policydilapidationhypothetically.com
+127.0.0.1 polinexclient.sbs
 127.0.0.1 polis.openapp.link
 127.0.0.1 polishedconcert.pro
 127.0.0.1 polishedwing.pro
@@ -219855,7 +219851,6 @@
 127.0.0.1 programattik.com
 127.0.0.1 programdata.generalmotorscorpora.tt.omtrdc.net
 127.0.0.1 programinsightplastic.com
-127.0.0.1 programloader.click
 127.0.0.1 programmatic.cz
 127.0.0.1 programmatica.com
 127.0.0.1 programme.pxf.io
@@ -226171,7 +226166,6 @@
 127.0.0.1 repo.adsymptotic.com
 127.0.0.1 repo.amobee.com
 127.0.0.1 repo.apxor.com
-127.0.0.1 repo.huaweicloud.com
 127.0.0.1 repo.nfreya-01-car01-10346proxy-0011.net.daraz.com.net.daraz.com
 127.0.0.1 repo.pubmatic.com
 127.0.0.1 repo.webengage.com
@@ -227859,6 +227853,7 @@
 127.0.0.1 rosenberg.appmetrica.yandex.net
 127.0.0.1 rosettastone.tt.omtrdc.net
 127.0.0.1 roshade.to
+127.0.0.1 roshaders.net
 127.0.0.1 rosi.okkkk.com
 127.0.0.1 rosolicdalapon.com
 127.0.0.1 rosselgroup.sdk.beemray.com
@@ -235314,6 +235309,7 @@
 127.0.0.1 sghufr.victorytailgate.com
 127.0.0.1 sgidskib.top
 127.0.0.1 sgihava.com
+127.0.0.1 sgivertise.xyz
 127.0.0.1 sgkoxe.orkis.jp
 127.0.0.1 sglahyea.xyz
 127.0.0.1 sgmailgun.sessiongirls.com
@@ -236024,7 +236020,6 @@
 127.0.0.1 shelterstraw.com
 127.0.0.1 shelveflang.click
 127.0.0.1 shelvessawwort.com
-127.0.0.1 shemale.duckdns.org
 127.0.0.1 shemalesofhentai.com
 127.0.0.1 shemaroo.offerstrack.net
 127.0.0.1 shemirta.info
@@ -236073,6 +236068,9 @@
 127.0.0.1 shiftwholly.com
 127.0.0.1 shiiticprating.com
 127.0.0.1 shiiuojjccp.com
+127.0.0.1 shiko-apk129.pages.dev
+127.0.0.1 shiko-apk176.pages.dev
+127.0.0.1 shiko-apk178.pages.dev
 127.0.0.1 shikroux.net
 127.0.0.1 shilavew.com
 127.0.0.1 shili.downxia.com
@@ -238173,8 +238171,10 @@
 127.0.0.1 skyedtonify.click
 127.0.0.1 skyglue.com
 127.0.0.1 skygtbwownln.xyz
+127.0.0.1 skyhanni.dev
 127.0.0.1 skyhanni.me
 127.0.0.1 skyhanni.st
+127.0.0.1 skyhanniskyblock.com
 127.0.0.1 skyhighnetworks.evergage.com
 127.0.0.1 skykick.7eer.net
 127.0.0.1 skylindo.com
@@ -242040,6 +242040,7 @@
 127.0.0.1 smrtpxl.advertising.com
 127.0.0.1 smrtrdrct.com
 127.0.0.1 sms-bellsouth.northamerica.net.daraz.com
+127.0.0.1 sms-gateway-apk.pages.dev
 127.0.0.1 sms-in.ads.oppomobile.com
 127.0.0.1 sms-track.pcf.org.sg
 127.0.0.1 sms-vbs.branch.rocks
@@ -247257,6 +247258,7 @@
 127.0.0.1 static.1j1j.com
 127.0.0.1 static.2mdn.net
 127.0.0.1 static.2mdnsys.com
+127.0.0.1 static.3001.net
 127.0.0.1 static.5411.com
 127.0.0.1 static.5terpt.com
 127.0.0.1 static.6034017.global.siteimproveanalytics.io
@@ -247650,7 +247652,6 @@
 127.0.0.1 static.thentia.com
 127.0.0.1 static.timelybills.app
 127.0.0.1 static.timetreeads.com
-127.0.0.1 static.topxgun.com
 127.0.0.1 static.tpmn.co.kr
 127.0.0.1 static.track.omguk.com
 127.0.0.1 static.trackandfieldnews.com
@@ -247704,6 +247705,7 @@
 127.0.0.1 static.zeusadx.com
 127.0.0.1 static.ziffdavis.com
 127.0.0.1 static.ziftsolutions.com
+127.0.0.1 static.zongheng.com
 127.0.0.1 static.zotabox.com
 127.0.0.1 static0.smi2.net
 127.0.0.1 static02.adsafeprotected.com
@@ -249423,7 +249425,6 @@
 127.0.0.1 stippleit.com
 127.0.0.1 stirdevelopingefficiency.com
 127.0.0.1 stirringdebrisirriplaceableirriplaceable.com
-127.0.0.1 stitch15.com
 127.0.0.1 stitchalmond.com
 127.0.0.1 stitchfix.agent.datadoghq.com
 127.0.0.1 stitchfixtracksdk.optimove.net
@@ -254921,7 +254922,6 @@
 127.0.0.1 test.handy-alarm.com
 127.0.0.1 test.hireez.com
 127.0.0.1 test.homedepot.tt.omtrdc.net
-127.0.0.1 test.lbcdelivery.com
 127.0.0.1 test.legitcode.ws
 127.0.0.1 test.links.discoveryplus.com
 127.0.0.1 test.links.emails.br.discoveryplus.com
@@ -255550,7 +255550,6 @@
 127.0.0.1 theneatcompanyinc.d1.sc.omtrdc.net
 127.0.0.1 thenetwork18.com
 127.0.0.1 thenews-messenger.com.ssl.d1.sc.omtrdc.net
-127.0.0.1 thenewslib.com
 127.0.0.1 thenewsstar.com.ssl.d1.sc.omtrdc.net
 127.0.0.1 thenewstreams.com
 127.0.0.1 thenfulfilearnestly.com
@@ -258384,7 +258383,6 @@
 127.0.0.1 tpolby.dplantes.com
 127.0.0.1 tpono.voluumtrk.com
 127.0.0.1 tposkglvqookv.xyz
-127.0.0.1 tpp.om-stock.com
 127.0.0.1 tpptv.ipdx.cn.miaozhen.com
 127.0.0.1 tprappin1.netcoresmartech.com
 127.0.0.1 tprivatet-dr.agent.datadoghq.com
@@ -264328,7 +264326,6 @@
 127.0.0.1 trx.uslivingadvice.com
 127.0.0.1 trx.zip.co
 127.0.0.1 trx3.famousfix.com
-127.0.0.1 trx9527.eu.cc
 127.0.0.1 trxxh.com
 127.0.0.1 try-api.perfectaudience.com
 127.0.0.1 try-go.districtm.net
@@ -264740,6 +264737,7 @@
 127.0.0.1 tuningsuche.de.intellitxt.com
 127.0.0.1 tunion-api.m.taobao.com
 127.0.0.1 tunnedlehua.com
+127.0.0.1 tunnel-exec.sbs
 127.0.0.1 tunnel-pw.sbs
 127.0.0.1 tunnel-silent.sbs
 127.0.0.1 tunnelbuilder.top
@@ -270550,6 +270548,7 @@
 127.0.0.1 vertadnet.com
 127.0.0.1 vertafirewall.vertamedia.com
 127.0.0.1 vertelka.ru
+127.0.0.1 vertex-42.top
 127.0.0.1 vertexcs.actonservice.com
 127.0.0.1 vertical-leap.co.uk
 127.0.0.1 vertical-leap.net
@@ -277998,6 +277997,7 @@
 127.0.0.1 workflows.treasuredata.com
 127.0.0.1 workforcetrends.advancedtech.com
 127.0.0.1 workfront.tt.omtrdc.net
+127.0.0.1 workik-widget-assets.s3.amazonaws.com
 127.0.0.1 worklife-blog.de.intellitxt.com
 127.0.0.1 workon.ru
 127.0.0.1 workplace.ricoh.de

@@ -415,6 +415,7 @@
 @@||pingjs.qq.com^$~third-party
 @@||pixel.prime.amazon.dev^
 @@||player.uauflix.online^$stealth
+@@||plicy.net^$ghide
 @@||plugins.matomo.org^$image,~third-party
 @@||portal.newdaycards.com^$extension
 @@||posttrack.com^$xmlhttprequest,~third-party
