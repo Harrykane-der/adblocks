@@ -7,12 +7,14 @@
 ||*-sdk.rum.aliyuncs.com^
 ||*.exaapi.com^
 ||*.mmstat.com^
+||*.wap.xsbiquge.com^
 ||*adapt-beacon.awsprodops.movetv.com^
 ||*cdn-settings.appsflyersdk.com^
 ||*conversions.appsflyersdk.com^
 ||*launches.appsflyersdk.com^
 ||*mistat*.xiaomi.com^
 ||*register.appsflyersdk.com^
+||*serror*.wo.com.cn^
 ||*stun.kugou.com^
 ||*tsdk.vivo.com.cn^
 ||*two-gun-volley.pages.dev^
@@ -128,6 +130,8 @@
 ||analytics.*.sky.com^
 ||analyzer*.fc2.com^
 ||anti-automation-v*.b-cdn.net^$doc
+||ap*.jj20.com^
+||ap*.pl520.com^
 ||api*.amplitude.com^
 ||api*.batmobi.net^
 ||api*.batmobil.net^
@@ -227,6 +231,7 @@
 ||customerevents.us-east-*.internal.dradis.netflix.com^
 ||cza*.crazygames.com^
 ||d*.ruiwen.com^
+||d*.wanzhuang.com^
 ||d*.xinshipu.com^
 ||da.hornbach.*^
 ||data-track*.yingxiong.com^
@@ -522,6 +527,8 @@
 ||sdk-*.moengage.com^
 ||sdk.fra-*.braze.eu^
 ||securedoc.*.workers.dev^$doc
+||sell*.etlong.com^
+||sense-*.tapdb.net^
 ||sensorsdata*.read.duokan.com^
 ||servo-report.keepstreams.*^
 ||sher.*.hu^
@@ -578,6 +585,7 @@
 ||tnc-va*.capcutapi.com^
 ||tnc16-*.byteoversea.com^
 ||tnc16-*.hypic.com^
+||toujing*.top^
 ||tr.*.espmp-*fr.net^
 ||trace-*.free-reels.com^
 ||trace-*.hungrypanda.co^
@@ -604,6 +612,7 @@
 ||ulog-*.ksapisrv.com^
 ||ulog.*.ksapisrv.com^
 ||ulog.*.kwai-pro.com^
+||um*.com^$third-party
 ||umami-*.sufrah.net^
 ||union*.365inews.com^
 ||us.*.qwadro.com^
