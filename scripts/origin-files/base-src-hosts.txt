@@ -47970,7 +47970,6 @@
 127.0.0.1 adclerks.com
 127.0.0.1 adclick.com
 127.0.0.1 adclick.eqmob.com
-127.0.0.1 adclick.g.doublecklick.net
 127.0.0.1 adclick.g.doubleclick.net
 127.0.0.1 adclick.pk
 127.0.0.1 adclick.tencentmusic.com
@@ -50186,7 +50185,6 @@
 127.0.0.1 ads.priel.co.kr
 127.0.0.1 ads.printscr.com
 127.0.0.1 ads.prisacom.com
-127.0.0.1 ads.privacy.qq.com
 127.0.0.1 ads.pro-market.net
 127.0.0.1 ads.program3.com
 127.0.0.1 ads.proxibid.com
@@ -55606,7 +55604,6 @@
 127.0.0.1 alimebotpartner.net.daraz.com
 127.0.0.1 alimonylaterdevious.com
 127.0.0.1 alina.5clo0xmbf.com
-127.0.0.1 alineeleuterio.com.br
 127.0.0.1 alingrethertantin.info
 127.0.0.1 alingsas.shielllld.space
 127.0.0.1 alini.de
@@ -59813,7 +59810,6 @@
 127.0.0.1 api.trig.tech
 127.0.0.1 api.triplelift.com
 127.0.0.1 api.trueaudience.io
-127.0.0.1 api.ts.feedback.71.am
 127.0.0.1 api.ts.feedback.qy.net
 127.0.0.1 api.tubemogul.com
 127.0.0.1 api.tuisong.baidu.com
@@ -62184,6 +62180,7 @@
 127.0.0.1 aqf-4.tlnk.io
 127.0.0.1 aqhz.xyz
 127.0.0.1 aqi.wd.amberweather.com
+127.0.0.1 aqianniao.com
 127.0.0.1 aqiemc.xyz
 127.0.0.1 aqjbfed.com
 127.0.0.1 aqkh1zlabkvz8tdu.net.daraz.com
@@ -73655,7 +73652,6 @@
 127.0.0.1 c2.hostcon.st
 127.0.0.1 c2.l.qq.com
 127.0.0.1 c2.lifestyleguideusa.com
-127.0.0.1 c2.mc-live.online
 127.0.0.1 c2.mouseflow.com
 127.0.0.1 c2.newamericancenter.com
 127.0.0.1 c2.popads.net
@@ -74615,7 +74611,6 @@
 127.0.0.1 capsulebio.happycustomer.io
 127.0.0.1 captainad.com
 127.0.0.1 captcha.trip-79.at
-127.0.0.1 captcha.trip81co.co
 127.0.0.1 captchafine.live
 127.0.0.1 captchamng.net.daraz.com
 127.0.0.1 captec.actonsoftware.com
@@ -76128,7 +76123,6 @@
 127.0.0.1 cdn.fedykr.com
 127.0.0.1 cdn.fegivja.com
 127.0.0.1 cdn.fexyop.com
-127.0.0.1 cdn.file6.goodid.com
 127.0.0.1 cdn.firstimpression.io
 127.0.0.1 cdn.flashtalking.com.edgekey.net
 127.0.0.1 cdn.flurry.com
@@ -82146,7 +82140,6 @@
 127.0.0.1 clientjourney.optimove.net
 127.0.0.1 clientlog.midomi.com
 127.0.0.1 clientlog.portal.office.com
-127.0.0.1 clientlog3.music.163.com
 127.0.0.1 clientmanagement.lijit.com
 127.0.0.1 clientmetrics-augmentum.kik.com
 127.0.0.1 clientmetrics-pa.googleapis.com
@@ -83099,7 +83092,6 @@
 127.0.0.1 cloudservice13.kingsoft-office-service.com
 127.0.0.1 cloudservice14.kingsoft-office-service.com
 127.0.0.1 cloudservice17.kingsoft-office-service.com
-127.0.0.1 cloudservice22.kingsoft-office-service.com
 127.0.0.1 cloudservice24.kingsoft-office-service.com
 127.0.0.1 cloudservice27.kingsoft-office-service.com
 127.0.0.1 cloudshop88.net
@@ -87240,7 +87232,6 @@
 127.0.0.1 corveseiren.com
 127.0.0.1 coryljanty.cam
 127.0.0.1 corz-client.net
-127.0.0.1 corzclient.cc
 127.0.0.1 cos1999.top
 127.0.0.1 cosabellatracksdk.optimove.net
 127.0.0.1 cosanostra.openapp.link
@@ -90158,7 +90149,6 @@
 127.0.0.1 d.yoyi.com.cn
 127.0.0.1 d.yoyi.tv
 127.0.0.1 d.ziyuanm.com
-127.0.0.1 d0.sina.com.cn
 127.0.0.1 d0.xcar.com.cn
 127.0.0.1 d00.ns.emailvision.authenticate.net.daraz.com
 127.0.0.1 d00b-e60a-eac8-18cf.reporo.net
@@ -90195,7 +90185,6 @@
 127.0.0.1 d1.mobaders.com
 127.0.0.1 d1.sc.omtrdc.net
 127.0.0.1 d1.showself.com
-127.0.0.1 d1.sina.com.cn
 127.0.0.1 d1.sv.omtrdc.net
 127.0.0.1 d1.zedo.com
 127.0.0.1 d1.zhuangxiu6.com
@@ -90637,7 +90626,6 @@
 127.0.0.1 d2.btttag.com
 127.0.0.1 d2.leadlander.com
 127.0.0.1 d2.sc.omtrdc.net
-127.0.0.1 d2.sina.com.cn
 127.0.0.1 d2.sv.omtrdc.net
 127.0.0.1 d2.zedo.com
 127.0.0.1 d200108c6x0w2v.cloudfront.net
@@ -91407,7 +91395,6 @@
 127.0.0.1 d4h.adx1.com
 127.0.0.1 d4ngwggzm3w7j.cloudfront.net
 127.0.0.1 d5.server.cpmstar.com
-127.0.0.1 d5.sina.com.cn
 127.0.0.1 d5.zedo.com
 127.0.0.1 d507-8f9f-0c7c-b11a.reporo.net
 127.0.0.1 d50c5ef2be.947a482789.com
@@ -91476,7 +91463,6 @@
 127.0.0.1 d6wzv57amlrv3.cloudfront.net
 127.0.0.1 d7.mobaders.com
 127.0.0.1 d7.moseasia.com
-127.0.0.1 d7.sina.com.cn
 127.0.0.1 d7.zedo.com
 127.0.0.1 d7016uqa4s0lw.cloudfront.net
 127.0.0.1 d70cb4a85b.c4fb8f2af8.com
@@ -91510,7 +91496,6 @@
 127.0.0.1 d7t3qhxxipimh.cloudfront.net
 127.0.0.1 d7tst6bnt99p2.cloudfront.net
 127.0.0.1 d7wfw.voluumtrk.com
-127.0.0.1 d8.sina.com.cn
 127.0.0.1 d8.zedo.com
 127.0.0.1 d806-us.api.decibelinsight.net
 127.0.0.1 d810.mysanantonio.com
@@ -91555,7 +91540,6 @@
 127.0.0.1 d8ztthy83v8575td.emailvision.authenticate.net.daraz.com
 127.0.0.1 d8ztthy83v8575td.emailvision.sjc12enticate.net.daraz.com
 127.0.0.1 d9.flashtalking.com
-127.0.0.1 d9.sina.com.cn
 127.0.0.1 d90-7.tlnk.io
 127.0.0.1 d90z5o386dhs7.cloudfront.net
 127.0.0.1 d91i6bsb0ef59.cloudfront.net
@@ -91608,7 +91592,6 @@
 127.0.0.1 da.hunantv.com
 127.0.0.1 da.maif.fr
 127.0.0.1 da.mgtv.com
-127.0.0.1 da.mmarket.com
 127.0.0.1 da.netease.com
 127.0.0.1 da.rabobank.nl
 127.0.0.1 da.rosrabota.ru
@@ -95613,6 +95596,7 @@
 127.0.0.1 dautruongdanhvong.com
 127.0.0.1 dautukiemtien.net
 127.0.0.1 dauvtt.dsigno.es
+127.0.0.1 dav.aventura-valet-parking.com
 127.0.0.1 dav.davrontech.com
 127.0.0.1 dav75.users.avadacom.com
 127.0.0.1 davaipogovorim.mirtesen.ru
@@ -97900,6 +97884,7 @@
 127.0.0.1 dha-115-118.tt.omtrdc.net
 127.0.0.1 dha-50-120.tt.omtrdc.net
 127.0.0.1 dha-95-96.tt.omtrdc.net
+127.0.0.1 dha6211.synology.me
 127.0.0.1 dhadbeensoattr.info
 127.0.0.1 dhads.net
 127.0.0.1 dhaganddhopobjects.net.daraz.com
@@ -99326,6 +99311,7 @@
 127.0.0.1 dl-test.rivafashion.com
 127.0.0.1 dl-vip.bav.baidu.com
 127.0.0.1 dl-vip.pcfaster.baidu.co.th
+127.0.0.1 dl.1003b.56a.com
 127.0.0.1 dl.2345.cn
 127.0.0.1 dl.2345.com
 127.0.0.1 dl.4kporn.xxx
@@ -100589,7 +100575,6 @@
 127.0.0.1 down.hyprmx.com
 127.0.0.1 down.laomaotao.net
 127.0.0.1 down.pcclear.com
-127.0.0.1 down.qqfarmer.com.cn
 127.0.0.1 down.ruanmei.com
 127.0.0.1 down.winads.cn
 127.0.0.1 down.winbaicai.com
@@ -100641,6 +100626,7 @@
 127.0.0.1 download.fuyuncc.com
 127.0.0.1 download.gameanalytics.com
 127.0.0.1 download.getneema.com
+127.0.0.1 download.haozip.com
 127.0.0.1 download.headhelp.io
 127.0.0.1 download.helponymous.com
 127.0.0.1 download.howtosellahouse.info
@@ -101108,7 +101094,6 @@
 127.0.0.1 drfoou.urbanstore.cz
 127.0.0.1 drgenov.com
 127.0.0.1 drgsdocker.ns.emailvision.authenticate.net.daraz.com
-127.0.0.1 drhenrylopez.com
 127.0.0.1 drhouseforum.de.intellitxt.com
 127.0.0.1 dribbleads.com
 127.0.0.1 dribturbot.com
@@ -142309,6 +142294,7 @@
 127.0.0.1 faberadv01.webtrekk.net
 127.0.0.1 fabfurnish01.webtrekk.net
 127.0.0.1 fabindiagroup.net.daraz.com
+127.0.0.1 fable-shine.com
 127.0.0.1 fabletics-influencer.pxf.io
 127.0.0.1 fabletics.7eer.net
 127.0.0.1 fabric.io
@@ -144084,6 +144070,7 @@
 127.0.0.1 file.ipinyou.com.cn
 127.0.0.1 file.message.cnzz.com
 127.0.0.1 file.net.daraz.com
+127.0.0.1 file.uhsea.com
 127.0.0.1 filea.ns.emailvision.net.daraz.com
 127.0.0.1 filebanner.com
 127.0.0.1 filecontrol.ru
@@ -147787,7 +147774,6 @@
 127.0.0.1 game.letvstore.com
 127.0.0.1 game.lwpxa.co
 127.0.0.1 game.ojlic.co
-127.0.0.1 game.pps.tv
 127.0.0.1 game.qidian.com
 127.0.0.1 game.res.meizu.com
 127.0.0.1 game.rising.cn
@@ -148052,7 +148038,6 @@
 127.0.0.1 gatewey.net
 127.0.0.1 gather.donga.com
 127.0.0.1 gatherjames.com
-127.0.0.1 gathkenya.com
 127.0.0.1 gatoareewhee.net
 127.0.0.1 gator.com
 127.0.0.1 gatr.hit.gemius.pl
@@ -148687,7 +148672,6 @@
 127.0.0.1 geslinginst.shop
 127.0.0.1 gessdashb6.fun
 127.0.0.1 gestiondocumentaire.ricoh.fr
-127.0.0.1 gestordeconfort.com
 127.0.0.1 gestroom.it
 127.0.0.1 gesundpedia.de.intellitxt.com
 127.0.0.1 gesvfvfhhb6.fun
@@ -160952,6 +160936,7 @@
 127.0.0.1 hellofresh01.webtrekk.net
 127.0.0.1 hellofreshde01.webtrekk.net
 127.0.0.1 hellogain.actonservice.com
+127.0.0.1 hellogptzh.com
 127.0.0.1 hellominimshanging.com
 127.0.0.1 hellomusicllc.d1.sc.omtrdc.net
 127.0.0.1 hellosherpa.com
@@ -161535,6 +161520,7 @@
 127.0.0.1 hirmatrix.hu
 127.0.0.1 hirmerde.widget.criteo.com
 127.0.0.1 hirr96k8ojmc3al-p.adktrack32.xyz
+127.0.0.1 hirsiz.receptayyiperdogan.top
 127.0.0.1 hirurdou.net
 127.0.0.1 his01.webtrekk.net
 127.0.0.1 hisearch-dra.dt.dbankcloud.com
@@ -163307,7 +163293,6 @@
 127.0.0.1 htcdn.adx1.com
 127.0.0.1 htcnbx.odkarla.cz
 127.0.0.1 htd7hththt0motieas.net.daraz.com
-127.0.0.1 htdentshop.com
 127.0.0.1 htdn.adx1.com
 127.0.0.1 htdvt.com
 127.0.0.1 htewng.plesio.bg
@@ -163735,7 +163720,6 @@
 127.0.0.1 hw.doclogin.net.daraz.com
 127.0.0.1 hw.net.daraz.com
 127.0.0.1 hw.testulebottega.com
-127.0.0.1 hw.zuimeitianqi.com
 127.0.0.1 hw.zzpa3e62zt91c04r.administrator.net.daraz.com
 127.0.0.1 hw2653.lom.lon2.tt.omtrdc.net
 127.0.0.1 hw3dfj63k59tyvxd.sjc12enticate.net.daraz.com
@@ -174294,7 +174278,6 @@
 127.0.0.1 jicypigra.com
 127.0.0.1 jidfdaxi.com
 127.0.0.1 jieshimaya.xyz
-127.0.0.1 jietu212.oss-cn-hongkong.aliyuncs.com
 127.0.0.1 jifbxa.dajar.pl
 127.0.0.1 jifen.2345.cn
 127.0.0.1 jifen.2345.com
@@ -176471,7 +176454,6 @@
 127.0.0.1 kamachilinins.com
 127.0.0.1 kamadenumagazine.moengage.com
 127.0.0.1 kamahiunvisor.shop
-127.0.0.1 kamaikendraapk.com.in
 127.0.0.1 kamalafooner.space
 127.0.0.1 kamarhati.treker.fun
 127.0.0.1 kamassmyalia.com
@@ -185636,6 +185618,7 @@
 127.0.0.1 lonazia.xyz
 127.0.0.1 london-mboxedge28.tt.omtrdc.net
 127.0.0.1 london.masterofcity.com
+127.0.0.1 londonairportstransfer.co.uk
 127.0.0.1 lonebeacon.actonservice.com
 127.0.0.1 loneday.com
 127.0.0.1 loneextreme.pro
@@ -199844,7 +199827,6 @@
 127.0.0.1 msg.youku.com
 127.0.0.1 msg1.video.qiyi.com
 127.0.0.1 msg2.video.qiyi.com
-127.0.0.1 msga.71.am
 127.0.0.1 msga.cupid.iqiyi.com
 127.0.0.1 msga.ptqy.gitv.tv
 127.0.0.1 msgapi.umeng.com
@@ -222779,7 +222761,6 @@
 127.0.0.1 qorf.nxh2h.cn
 127.0.0.1 qorlxle.com
 127.0.0.1 qortex.ai
-127.0.0.1 qosp.msg.71.am
 127.0.0.1 qotnke.natureone.co.kr
 127.0.0.1 qoub.rtslgov.cn
 127.0.0.1 qoubliy.top
@@ -224278,8 +224259,6 @@
 127.0.0.1 rbvgaetqsk.love
 127.0.0.1 rbwbem.costacroisieres.be
 127.0.0.1 rbxaim.cc
-127.0.0.1 rbxnexus.to
-127.0.0.1 rbxtools.to
 127.0.0.1 rc-au.imrworldwide.com
 127.0.0.1 rc-ext-geo.rlcdn.com
 127.0.0.1 rc-studio.inmobi.com
@@ -227778,7 +227757,6 @@
 127.0.0.1 romtel01.webtrekk.net
 127.0.0.1 romtheoth.work
 127.0.0.1 romulti.me
-127.0.0.1 romulti.net
 127.0.0.1 ron.vrtzads.com
 127.0.0.1 roncesvalles.treker.fun
 127.0.0.1 ronsearch.adk2x.com
@@ -227852,7 +227830,6 @@
 127.0.0.1 rosenberg.appmetrica.webvisor.com
 127.0.0.1 rosenberg.appmetrica.yandex.net
 127.0.0.1 rosettastone.tt.omtrdc.net
-127.0.0.1 roshade.to
 127.0.0.1 roshaders.net
 127.0.0.1 rosi.okkkk.com
 127.0.0.1 rosolicdalapon.com
@@ -231835,7 +231812,6 @@
 127.0.0.1 sawseveralholepossible.live
 127.0.0.1 sax.mobile.sina.cn
 127.0.0.1 sax.sina.cn
-127.0.0.1 sax.sina.com.cn
 127.0.0.1 sax1.sina.com.cn
 127.0.0.1 sax2.sina.com.cn
 127.0.0.1 sax3.sina.com.cn
@@ -247482,7 +247458,6 @@
 127.0.0.1 static.ichehome.com
 127.0.0.1 static.icyads.com
 127.0.0.1 static.ieplads.com
-127.0.0.1 static.ilclock.com
 127.0.0.1 static.imagineobx.com
 127.0.0.1 static.img.imagecdn.cn
 127.0.0.1 static.imprexis.biz
@@ -247652,6 +247627,7 @@
 127.0.0.1 static.thentia.com
 127.0.0.1 static.timelybills.app
 127.0.0.1 static.timetreeads.com
+127.0.0.1 static.topxgun.com
 127.0.0.1 static.tpmn.co.kr
 127.0.0.1 static.track.omguk.com
 127.0.0.1 static.trackandfieldnews.com
@@ -247705,7 +247681,6 @@
 127.0.0.1 static.zeusadx.com
 127.0.0.1 static.ziffdavis.com
 127.0.0.1 static.ziftsolutions.com
-127.0.0.1 static.zongheng.com
 127.0.0.1 static.zotabox.com
 127.0.0.1 static0.smi2.net
 127.0.0.1 static02.adsafeprotected.com
@@ -249264,6 +249239,7 @@
 127.0.0.1 stellar-dating2.fun
 127.0.0.1 stellarmingle.store
 127.0.0.1 stellaservice.com
+127.0.0.1 stellaspicy.com
 127.0.0.1 stelsarg.net
 127.0.0.1 stemboastfulrattle.com
 127.0.0.1 stemmedgerres.click
@@ -266878,7 +266854,6 @@
 127.0.0.1 uniquevintage.btttag.com
 127.0.0.1 uniquevintage.ojrq.net
 127.0.0.1 unisalute.tt.omtrdc.net
-127.0.0.1 unishade.cc
 127.0.0.1 unisound.cdnvideo.ru
 127.0.0.1 uniswaps.website
 127.0.0.1 unit.content-ad.net
@@ -269419,6 +269394,7 @@
 127.0.0.1 validacion.rayo.com.co
 127.0.0.1 validacionlx.agaval.com
 127.0.0.1 validafp.grupocasasbahia.com.br
+127.0.0.1 validardispositivos.com
 127.0.0.1 validate.appsflyer.com
 127.0.0.1 validate.onecount.net
 127.0.0.1 validation.mlbadvancedmedialp.tt.omtrdc.net
@@ -270548,7 +270524,6 @@
 127.0.0.1 vertadnet.com
 127.0.0.1 vertafirewall.vertamedia.com
 127.0.0.1 vertelka.ru
-127.0.0.1 vertex-42.top
 127.0.0.1 vertexcs.actonservice.com
 127.0.0.1 vertical-leap.co.uk
 127.0.0.1 vertical-leap.net
@@ -288926,7 +288901,6 @@
 127.0.0.1 ynrwd.voluumtrk.com
 127.0.0.1 ynud.heizundg.cn
 127.0.0.1 ynudoo.shoeby.nl
-127.0.0.1 ynuf.aliapp.org
 127.0.0.1 ynuf.alipay.com
 127.0.0.1 ynumto.targetdeal.ro
 127.0.0.1 ynw4mx6lvnv50wmp.twtelecom.net.daraz.com
