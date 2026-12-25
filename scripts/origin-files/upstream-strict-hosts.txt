@@ -1,2 +1,2 @@
-# strict_hosts-0 2026-12-25 03:45:16 UTC
+# strict_hosts-0 2026-12-25 12:47:27 UTC
 # https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt
